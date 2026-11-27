@@ -1,0 +1,431 @@
+{
+  "error_type_rules": [
+    {
+      "id": "err_verb_form_irregular_past",
+      "error_type": "verb_form_irregular_past",
+      "level": "A2",
+      "title": "Неправильные глаголы в прошедшем времени",
+      "rule_ru": "{base} — неправильный глагол, в прошедшем времени: {past}.",
+      "rule_ru_generic": "Неправильные глаголы образуют прошедшее время особой формой (go — went), а не с -ed.",
+      "rule_en": "{base} is an irregular verb: the past form is {past}.",
+      "rule_en_generic": "Irregular verbs have a special past form (go — went); don't add -ed.",
+      "table": "irregular_verbs",
+      "example_wrong": "I goed to the park.",
+      "example_right": "I went to the park.",
+      "cases": {}
+    },
+    {
+      "id": "err_subject_verb_agreement",
+      "error_type": "subject_verb_agreement",
+      "level": "A1",
+      "title": "Согласование подлежащего и глагола",
+      "rule_ru": "В Present Simple с he/she/it к глаголу добавляется -s/-es: she walks, he goes; is — для he/she/it, are — для we/you/they.",
+      "rule_en": "In the Present Simple, add -s/-es to the verb after he/she/it (she walks); use is with one person or thing and are with more than one.",
+      "example_wrong": "She walk in the park.",
+      "example_right": "She walks in the park.",
+      "cases": {
+        "s_ending": {
+          "ru": "В Present Simple с he/she/it к глаголу добавляется -s/-es: she gets up.",
+          "en": "In the Present Simple, add -s/-es after he/she/it: she gets up."
+        },
+        "has_got": {
+          "ru": "С he/she/it говорим has got, а не have got.",
+          "en": "Use has got with he/she/it, not have got."
+        },
+        "there_are": {
+          "ru": "There are — с существительным во множественном числе: there are many birds.",
+          "en": "Use there are with plural nouns: there are many birds."
+        },
+        "is_are": {
+          "ru": "Is — для одного человека или предмета, are — для нескольких и для you/we/they.",
+          "en": "Use is for one person or thing and are for more than one and for you/we/they."
+        }
+      }
+    },
+    {
+      "id": "err_tense_choice",
+      "error_type": "tense_choice",
+      "level": "A2",
+      "title": "Выбор времени",
+      "rule_ru": "Время зависит от ситуации: сейчас — Present Continuous (I am walking), регулярно — Present Simple, законченное прошлое (yesterday, last, ago) — Past Simple, период до настоящего (since, for) — Present Perfect.",
+      "rule_en": "Choose the tense from the time: now → Present Continuous; habits → Present Simple; a finished time (yesterday, last year, ago) → Past Simple; a period up to now (since, for) → Present Perfect (Continuous).",
+      "example_wrong": "Yesterday I go to school.",
+      "example_right": "Yesterday I went to school.",
+      "cases": {
+        "now": {
+          "ru": "О том, что происходит прямо сейчас, говорим в Present Continuous: am/is/are + глагол с -ing.",
+          "en": "For actions happening now, use the Present Continuous: am/is/are + -ing."
+        },
+        "habit": {
+          "ru": "О привычках и регулярных действиях говорим в Present Simple.",
+          "en": "For habits and routines, use the Present Simple."
+        },
+        "finished_past": {
+          "ru": "Если время закончилось (yesterday, last year, ago), нужен Past Simple.",
+          "en": "With a finished time such as yesterday, last year or ago, use the Past Simple."
+        },
+        "since_for": {
+          "ru": "С since и for о периоде до настоящего момента нужен Present Perfect.",
+          "en": "With since or for and a period up to now, use the Present Perfect."
+        },
+        "ongoing": {
+          "ru": "О действии, которое началось в прошлом и продолжается, говорим в Present Perfect Continuous: for — период, since — начало.",
+          "en": "For an activity that started in the past and is still going on, use the Present Perfect Continuous with for (a period) or since (a starting point)."
+        }
+      }
+    },
+    {
+      "id": "err_article",
+      "error_type": "article",
+      "level": "A1",
+      "title": "Артикли",
+      "rule_ru": "Перед исчисляемым существительным в единственном числе нужен артикль: a — когда говорим впервые или «какой-то» (a dog), the — когда понятно, о каком именно (the dog in the park).",
+      "rule_en": "A singular countable noun needs an article: a/an for something new or any one (a dog), the when it is clear which one (the dog in the park).",
+      "example_wrong": "I have dog.",
+      "example_right": "I have a dog.",
+      "cases": {}
+    },
+    {
+      "id": "err_preposition",
+      "error_type": "preposition",
+      "level": "A2",
+      "title": "Предлоги",
+      "rule_ru": "{word} употребляется с предлогом {prep}.",
+      "rule_ru_generic": "Многие глаголы и прилагательные требуют определённого предлога; его нужно запоминать вместе со словом.",
+      "rule_en": "We say {word} {prep}.",
+      "rule_en_generic": "Many verbs and adjectives take a fixed preposition; learn them together.",
+      "table": "verb_prepositions",
+      "example_wrong": "I depend from my parents.",
+      "example_right": "I depend on my parents.",
+      "cases": {}
+    },
+    {
+      "id": "err_plural_noun",
+      "error_type": "plural_noun",
+      "level": "A1",
+      "title": "Множественное число",
+      "rule_ru": "Множественное число обычно образуется с -s/-es (cats, boxes), но у некоторых слов особая форма: child — children, man — men, person — people.",
+      "rule_en": "Most nouns add -s/-es in the plural (cats, boxes), but some are irregular: child — children, man — men, person — people.",
+      "example_wrong": "Two childs are playing.",
+      "example_right": "Two children are playing.",
+      "cases": {}
+    },
+    {
+      "id": "err_word_order",
+      "error_type": "word_order",
+      "level": "A2",
+      "title": "Порядок слов",
+      "rule_ru": "Обычный порядок: подлежащее + глагол + дополнение; дополнение идёт сразу после глагола, наречия частоты — перед основным глаголом.",
+      "rule_en": "The usual order is subject + verb + object; the object comes right after the verb, and frequency adverbs go before the main verb.",
+      "example_wrong": "I like very much it.",
+      "example_right": "I like it very much.",
+      "cases": {}
+    },
+    {
+      "id": "err_spelling",
+      "error_type": "spelling",
+      "level": "A1",
+      "title": "Орфография",
+      "rule_ru": "Проверьте написание: {correct}.",
+      "rule_en": "Check the spelling: {correct}.",
+      "example_wrong": "I recieve a letter.",
+      "example_right": "I receive a letter.",
+      "cases": {}
+    },
+    {
+      "id": "err_vocabulary_choice",
+      "error_type": "vocabulary_choice",
+      "level": "A2",
+      "title": "Выбор слова",
+      "rule_ru": "В этом сочетании по-английски используется другое слово: {correct}.",
+      "rule_en": "In English this phrase uses a different word: {correct}.",
+      "example_wrong": "I made a photo.",
+      "example_right": "I took a photo.",
+      "cases": {}
+    },
+    {
+      "id": "err_gerund_infinitive",
+      "error_type": "gerund_infinitive",
+      "level": "B1",
+      "title": "Герундий или инфинитив",
+      "rule_ru": "После некоторых глаголов и выражений нужна форма -ing (enjoy, finish, look forward to), после других — to + глагол (want, decide, hope).",
+      "rule_en": "Some verbs and phrases are followed by -ing (enjoy, finish, look forward to); others by to + verb (want, decide, hope).",
+      "example_wrong": "I look forward to hear from you.",
+      "example_right": "I look forward to hearing from you.",
+      "cases": {}
+    },
+    {
+      "id": "err_conditional",
+      "error_type": "conditional",
+      "level": "B1",
+      "title": "Условные предложения",
+      "rule_ru": "После if не ставим will и would: If I have time, I will call you. / If I had time, I would call you.",
+      "rule_en": "Don't use will or would after if: If I have time, I will call you. / If I had time, I would call you.",
+      "example_wrong": "If I will have time, I will call you.",
+      "example_right": "If I have time, I will call you.",
+      "cases": {}
+    },
+    {
+      "id": "err_auxiliary_verb",
+      "error_type": "auxiliary_verb",
+      "level": "A1",
+      "title": "Вспомогательный глагол",
+      "rule_ru": "Глагол to be нельзя пропускать (I am a student). Вопросы и отрицания в Present и Past Simple строятся с do/does/did (Do you like coffee?). С agree, like, want не нужен am/is/are (I agree).",
+      "rule_en": "Don't leave out be (I am a student). Use do/does/did in Present and Past Simple questions and negatives (Do you like coffee?). Don't add be before verbs like agree, like, want (I agree).",
+      "example_wrong": "I am agree. / You like coffee?",
+      "example_right": "I agree. / Do you like coffee?",
+      "cases": {
+        "missing_be": {
+          "ru": "Глагол to be нельзя пропускать: My name is Kirill, I am a student.",
+          "en": "Don't leave out be: My name is Kirill, I am a student."
+        },
+        "age": {
+          "ru": "Возраст говорим через to be: I am 20 years old.",
+          "en": "We use be for age: I am 20 years old."
+        },
+        "do_question": {
+          "ru": "Вопросы в Present Simple строятся с do/does: Do you like coffee?",
+          "en": "Make Present Simple questions with do/does: Do you like coffee?"
+        },
+        "extra_be": {
+          "ru": "С agree, like, want не нужен am/is/are: I agree.",
+          "en": "Don't add be before verbs like agree, like, want: I agree."
+        }
+      }
+    },
+    {
+      "id": "err_other",
+      "error_type": "other",
+      "level": "A1–B2",
+      "title": "Прочее",
+      "rule_ru": "",
+      "rule_en": "",
+      "note": "Правило не показывается: пользователь видит только исправление. Такие ошибки записываются, чтобы позже выделить новый тип.",
+      "example_wrong": "—",
+      "example_right": "—",
+      "cases": {}
+    }
+  ],
+  "grammar_rules": [
+    {
+      "rule_id": "g_a1_be",
+      "level": "A1",
+      "topic_id": "a1_t1",
+      "language": "ru",
+      "title": "Глагол to be (am / is / are)",
+      "rule": "Глагол to be («быть») в настоящем времени: I am, he/she/it is, we/you/they are. В английском его нельзя пропускать: «Я студент» — I am a student. Возраст тоже говорим через to be: I am 20 years old.",
+      "formula": "I am · he/she/it is · we/you/they are; отрицание: am/is/are + not; вопрос: Am/Is/Are + подлежащее …?",
+      "examples": [
+        "I am a student.",
+        "She is from Spain.",
+        "We are friends.",
+        "Are you a teacher? — No, I am not."
+      ],
+      "mistake_wrong": "I student.",
+      "mistake_right": "I am a student.",
+      "cases": {}
+    },
+    {
+      "rule_id": "g_a1_have_got",
+      "level": "A1",
+      "topic_id": "a1_t2",
+      "language": "ru",
+      "title": "have got / has got, my / your, this / that",
+      "rule": "Have got — «у меня есть»: I/you/we/they have got, he/she/it has got. Притяжательные слова стоят перед существительным: my, your, his, her, its, our, their. This — этот (рядом), that — тот (далеко).",
+      "formula": "I/you/we/they have got · he/she/it has got; вопрос: Have/Has + подлежащее + got …?; отрицание: haven't/hasn't got",
+      "examples": [
+        "I have got two sisters.",
+        "She has got a cat.",
+        "This is our kitchen.",
+        "Is that your house?"
+      ],
+      "mistake_wrong": "She have got a cat.",
+      "mistake_right": "She has got a cat.",
+      "cases": {}
+    },
+    {
+      "rule_id": "g_a1_cafe",
+      "level": "A1",
+      "topic_id": "a1_t3",
+      "language": "ru",
+      "title": "would like, can; some / any",
+      "rule": "I would like (I'd like) — вежливое «я бы хотел». Can I have …? — «Можно мне …?». Some — в утверждениях и просьбах (some tea, Can I have some water?), any — в вопросах «есть ли …?» и в отрицаниях (Have you got any milk? We haven't got any cake).",
+      "formula": "I would like + существительное · Can I have …, please? · some — просьба/утверждение · any — вопрос/отрицание",
+      "examples": [
+        "I'd like a coffee, please.",
+        "Can I have some water?",
+        "Have you got any sandwiches?",
+        "We haven't got any milk."
+      ],
+      "mistake_wrong": "Can I have any cake?",
+      "mistake_right": "Can I have some cake?",
+      "cases": {
+        "some_any": "В просьбах используем some, а any — в вопросах «есть ли …?» и в отрицаниях."
+      }
+    },
+    {
+      "rule_id": "g_a2_present_simple",
+      "level": "A2",
+      "topic_id": "a2_t1",
+      "language": "ru",
+      "title": "Present Simple и наречия частоты",
+      "rule": "Present Simple — для привычек и того, что происходит регулярно. С he/she/it к глаголу добавляется -s/-es (works, goes, watches). Вопросы и отрицания строятся с do/does: Do you work? She doesn't work. Наречия частоты (always, usually, often, sometimes, never) стоят перед основным глаголом, но после am/is/are.",
+      "formula": "I/you/we/they work · he/she/it works; Do/Does + подлежащее + глагол?; don't/doesn't + глагол",
+      "examples": [
+        "She works in a hospital.",
+        "Do you often cook?",
+        "He doesn't drink coffee.",
+        "I am never late."
+      ],
+      "mistake_wrong": "She work in a bank.",
+      "mistake_right": "She works in a bank.",
+      "cases": {}
+    },
+    {
+      "rule_id": "g_a2_present_continuous",
+      "level": "A2",
+      "topic_id": "a2_t2",
+      "language": "ru",
+      "title": "Present Continuous; there is / there are",
+      "rule": "Present Continuous — то, что происходит прямо сейчас: am/is/are + глагол с -ing (I am walking, they are running). There is / there are — «есть, находится»: there is + единственное число, there are + множественное (There is a dog. There are two birds).",
+      "formula": "am/is/are + глагол-ing; вопрос: Am/Is/Are + подлежащее + глагол-ing?; there is + ед. ч. · there are + мн. ч.",
+      "examples": [
+        "I am walking in the park.",
+        "What are you doing?",
+        "There is a café near the lake.",
+        "There are many people today."
+      ],
+      "mistake_wrong": "I walk with my friend now.",
+      "mistake_right": "I am walking with my friend now.",
+      "cases": {}
+    },
+    {
+      "rule_id": "g_a2_past_simple",
+      "level": "A2",
+      "topic_id": "a2_t3",
+      "language": "ru",
+      "title": "Past Simple",
+      "rule": "Past Simple — законченные действия в прошлом (yesterday, last weekend, two days ago). Правильные глаголы получают -ed (visited, played), неправильные имеют особую форму (go — went, see — saw). Вопросы и отрицания строятся с did, а глагол остаётся в начальной форме: Did you go? I didn't go.",
+      "formula": "глагол + -ed / вторая форма; Did + подлежащее + глагол?; didn't + глагол",
+      "examples": [
+        "We visited a museum.",
+        "I went to the cinema yesterday.",
+        "Did you buy the tickets?",
+        "She didn't see the film."
+      ],
+      "mistake_wrong": "I goed to the park.",
+      "mistake_right": "I went to the park.",
+      "cases": {}
+    },
+    {
+      "rule_id": "g_b1_present_perfect",
+      "level": "B1",
+      "topic_id": "b1_t1",
+      "language": "en",
+      "title": "Present Perfect vs Past Simple",
+      "rule": "Use the Present Perfect (have/has + past participle) for experiences and results when the time is not said or not finished: I have been to Paris. Use the Past Simple when you say or ask when it happened: I went to Paris in 2023. Ever, never, already, yet and just usually go with the Present Perfect; yesterday, last year and ago go with the Past Simple.",
+      "formula": "have/has + past participle (been, seen, visited) · past simple + finished time (last year, in 2023, ago, when …?)",
+      "examples": [
+        "I have never been to Japan.",
+        "She went to Japan last spring.",
+        "Have you booked the hotel yet?",
+        "When did you arrive?"
+      ],
+      "mistake_wrong": "I have been to China last year.",
+      "mistake_right": "I went to China last year.",
+      "cases": {}
+    },
+    {
+      "rule_id": "g_b1_modals",
+      "level": "B1",
+      "topic_id": "b1_t2",
+      "language": "en",
+      "title": "should, have to, must",
+      "rule": "Should + verb gives advice: You should rest. Have to + verb means something is necessary because of rules or circumstances: I have to take this medicine twice a day. Must + verb shows strong necessity, often from the speaker: You must stay in bed. Mustn't means 'it is not allowed', but don't have to means 'it is not necessary'.",
+      "formula": "should / must + verb (no 'to') · have to / has to + verb · mustn't = not allowed · don't have to = not necessary",
+      "examples": [
+        "You should drink more water.",
+        "I have to see a doctor today.",
+        "You mustn't smoke here.",
+        "You don't have to pay. It's free."
+      ],
+      "mistake_wrong": "You should to rest.",
+      "mistake_right": "You should rest.",
+      "cases": {}
+    },
+    {
+      "rule_id": "g_b1_future_conditional",
+      "level": "B1",
+      "topic_id": "b1_t3",
+      "language": "en",
+      "title": "be going to / will; First Conditional",
+      "rule": "Be going to + verb is for plans and intentions you have already decided, and for predictions based on what you can see now: I'm going to apply for a master's. Will + verb is for decisions made at the moment of speaking, predictions and promises: I'll help you. The First Conditional talks about a real possible future: If + Present Simple, will + verb. Don't use will after if: If I pass the exam, I will celebrate.",
+      "formula": "am/is/are going to + verb · will + verb · If + Present Simple, will + verb",
+      "examples": [
+        "I'm going to study in Germany.",
+        "— It's cold. — I'll close the window.",
+        "If it rains, we will stay at home.",
+        "If you don't hurry, you will miss the bus."
+      ],
+      "mistake_wrong": "If I will get a scholarship, I will go.",
+      "mistake_right": "If I get a scholarship, I will go.",
+      "cases": {}
+    },
+    {
+      "rule_id": "g_b2_ppc",
+      "level": "B2",
+      "topic_id": "b2_t1",
+      "language": "en",
+      "title": "Present Perfect Continuous; formal questions",
+      "rule": "Use the Present Perfect Continuous (have/has been + -ing) for an activity that started in the past and is still going on or has just stopped, often with for and since: I have been working here for two years. It stresses how long the activity has lasted. Stative verbs (know, like, believe, be) usually take the simple form: I have known him for years. In an interview, prefer full, polite questions: Could you tell me about …? Would you mind explaining …?",
+      "formula": "have/has been + verb-ing + for (a period) / since (a starting point) · Could you … ? · Would you mind + verb-ing …?",
+      "examples": [
+        "I have been studying English since 2019.",
+        "How long have you been working there?",
+        "I have known my manager for five years.",
+        "Could you tell me about your previous job?"
+      ],
+      "mistake_wrong": "I am learning Python since three years.",
+      "mistake_right": "I have been learning Python for three years.",
+      "cases": {}
+    },
+    {
+      "rule_id": "g_b2_passive",
+      "level": "B2",
+      "topic_id": "b2_t2",
+      "language": "en",
+      "title": "The passive voice",
+      "rule": "In the passive, the focus is on the action or the object, not on who does it: be + past participle. Present: Data is collected every day. Past: The app was launched in 2020. Present Perfect: Millions of photos have been uploaded. Future: The results will be published. Use 'by' only if it is important who did it: The post was shared by a famous blogger.",
+      "formula": "am/is/are + past participle · was/were + past participle · has/have been + past participle · will be + past participle",
+      "examples": [
+        "English is spoken all over the world.",
+        "The first iPhone was released in 2007.",
+        "My password has been changed.",
+        "The video was made by a student."
+      ],
+      "mistake_wrong": "Our data is collect by every app.",
+      "mistake_right": "Our data is collected by every app.",
+      "cases": {
+        "form": "The passive is be + past participle: is collected, was made, have been sent."
+      }
+    },
+    {
+      "rule_id": "g_b2_second_conditional",
+      "level": "B2",
+      "topic_id": "b2_t3",
+      "language": "en",
+      "title": "Second Conditional; wish",
+      "rule": "The Second Conditional talks about unreal or unlikely situations in the present or future: If + Past Simple, would + verb. If I were the mayor, I would build more bike lanes. 'Were' is used for all persons in formal English (If I were …); 'was' is common in informal speech. Wish + Past Simple expresses a wish about the present that is not true now: I wish there were fewer cars (there are many cars now). Don't use would after if.",
+      "formula": "If + Past Simple, would + verb · I wish + Past Simple",
+      "examples": [
+        "If I were the mayor, I would ban cars in the centre.",
+        "If people recycled more, there would be less waste.",
+        "I wish I lived near the sea.",
+        "What would you do if you had more time?"
+      ],
+      "mistake_wrong": "If I would be the mayor, I would build more parks.",
+      "mistake_right": "If I were the mayor, I would build more parks.",
+      "cases": {}
+    }
+  ]
+}

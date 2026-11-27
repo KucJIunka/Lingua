@@ -1,0 +1,7934 @@
+[
+  {
+    "exercise_id": "ex_a1_t1_01",
+    "topic_id": "a1_t1",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "I ___ a student.",
+    "options": [],
+    "answer": "am",
+    "accepted": [],
+    "rule_id": "g_a1_be",
+    "explanation": null,
+    "words": [
+      "student"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t1_02",
+    "topic_id": "a1_t1",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "My friends ___ from Italy.",
+    "options": [],
+    "answer": "are",
+    "accepted": [],
+    "rule_id": "g_a1_be",
+    "explanation": null,
+    "words": [
+      "friend",
+      "from"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t1_03",
+    "topic_id": "a1_t1",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "___ she a teacher?",
+    "options": [],
+    "answer": "Is",
+    "accepted": [],
+    "rule_id": "g_a1_be",
+    "explanation": null,
+    "words": [
+      "teacher"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t1_04",
+    "topic_id": "a1_t1",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "He ___ not from London.",
+    "options": [],
+    "answer": "is",
+    "accepted": [],
+    "rule_id": "g_a1_be",
+    "explanation": null,
+    "words": [
+      "from"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t1_05",
+    "topic_id": "a1_t1",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "vocabulary",
+    "prompt": "Nice to ___ you!",
+    "options": [],
+    "answer": "meet",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "meet — встречать, знакомиться",
+    "words": [
+      "nice",
+      "meet"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t1_06",
+    "topic_id": "a1_t1",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "vocabulary",
+    "prompt": "Russia is a big ___.",
+    "options": [],
+    "answer": "country",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "country — страна",
+    "words": [
+      "country"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t1_07",
+    "topic_id": "a1_t1",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "They ___ my friends.",
+    "options": [
+      "is",
+      "am",
+      "are",
+      "be"
+    ],
+    "answer": "are",
+    "accepted": [],
+    "rule_id": "g_a1_be",
+    "explanation": null,
+    "words": [
+      "friend"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t1_08",
+    "topic_id": "a1_t1",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "I ___ twenty years old.",
+    "options": [
+      "have",
+      "am",
+      "is",
+      "are"
+    ],
+    "answer": "am",
+    "accepted": [],
+    "rule_id": "g_a1_be",
+    "explanation": "Возраст говорим через to be: I am 20 years old.",
+    "words": [
+      "old"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t1_09",
+    "topic_id": "a1_t1",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "What is your ___? — I am a teacher.",
+    "options": [
+      "job",
+      "name",
+      "age",
+      "city"
+    ],
+    "answer": "job",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "job — работа",
+    "words": [
+      "job",
+      "teacher"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t1_10",
+    "topic_id": "a1_t1",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "Where are you ___? — I am from Kazan.",
+    "options": [
+      "of",
+      "from",
+      "in",
+      "at"
+    ],
+    "answer": "from",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "from — из, от",
+    "words": [
+      "from"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t1_11",
+    "topic_id": "a1_t1",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "translate",
+    "skill": "grammar",
+    "prompt": "Меня зовут Анна.",
+    "options": [],
+    "answer": "My name is Anna.",
+    "accepted": [
+      "I am Anna."
+    ],
+    "rule_id": "g_a1_be",
+    "explanation": null,
+    "words": [
+      "name"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t1_12",
+    "topic_id": "a1_t1",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "translate",
+    "skill": "grammar",
+    "prompt": "Мы студенты.",
+    "options": [],
+    "answer": "We are students.",
+    "accepted": [],
+    "rule_id": "g_a1_be",
+    "explanation": null,
+    "words": [
+      "student"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t1_13",
+    "topic_id": "a1_t1",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "translate",
+    "skill": "grammar",
+    "prompt": "Он мой друг.",
+    "options": [],
+    "answer": "He is my friend.",
+    "accepted": [],
+    "rule_id": "g_a1_be",
+    "explanation": null,
+    "words": [
+      "friend"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t1_14",
+    "topic_id": "a1_t1",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "order",
+    "skill": "grammar",
+    "prompt": "Соберите предложение.",
+    "options": [
+      "you",
+      "are",
+      "from",
+      "Where"
+    ],
+    "answer": "Where are you from?",
+    "accepted": [],
+    "rule_id": "g_a1_be",
+    "explanation": null,
+    "words": [
+      "from"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t1_15",
+    "topic_id": "a1_t1",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "order",
+    "skill": "grammar",
+    "prompt": "Соберите предложение.",
+    "options": [
+      "teacher",
+      "My",
+      "is",
+      "sister",
+      "a"
+    ],
+    "answer": "My sister is a teacher.",
+    "accepted": [],
+    "rule_id": "g_a1_be",
+    "explanation": null,
+    "words": [
+      "teacher"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t1_01",
+    "topic_id": "a1_t1",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "___ you a student?",
+    "options": [
+      "Is",
+      "Am",
+      "Are",
+      "Be"
+    ],
+    "answer": "Are",
+    "accepted": [],
+    "rule_id": "g_a1_be",
+    "explanation": null,
+    "words": [
+      "student"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t1_02",
+    "topic_id": "a1_t1",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "My brother ___ eighteen years old.",
+    "options": [
+      "am",
+      "is",
+      "are",
+      "have"
+    ],
+    "answer": "is",
+    "accepted": [],
+    "rule_id": "g_a1_be",
+    "explanation": null,
+    "words": [
+      "old"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t1_03",
+    "topic_id": "a1_t1",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "We ___ from Russia.",
+    "options": [
+      "is",
+      "am",
+      "are",
+      "be"
+    ],
+    "answer": "are",
+    "accepted": [],
+    "rule_id": "g_a1_be",
+    "explanation": null,
+    "words": [
+      "from"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t1_04",
+    "topic_id": "a1_t1",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "I ___ not a teacher.",
+    "options": [],
+    "answer": "am",
+    "accepted": [],
+    "rule_id": "g_a1_be",
+    "explanation": null,
+    "words": [
+      "teacher"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t1_05",
+    "topic_id": "a1_t1",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "___ your friends from Spain?",
+    "options": [],
+    "answer": "Are",
+    "accepted": [],
+    "rule_id": "g_a1_be",
+    "explanation": null,
+    "words": [
+      "friend",
+      "from"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t1_06",
+    "topic_id": "a1_t1",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "She ___ my sister. She is my friend.",
+    "options": [
+      "is not",
+      "are not",
+      "am not",
+      "not is"
+    ],
+    "answer": "is not",
+    "accepted": [],
+    "rule_id": "g_a1_be",
+    "explanation": null,
+    "words": [
+      "friend"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t1_07",
+    "topic_id": "a1_t1",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "It ___ a nice city.",
+    "options": [],
+    "answer": "is",
+    "accepted": [],
+    "rule_id": "g_a1_be",
+    "explanation": null,
+    "words": [
+      "city",
+      "nice"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t1_08",
+    "topic_id": "a1_t1",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "— Are you from London? — No, I ___.",
+    "options": [
+      "am not",
+      "is not",
+      "are not",
+      "not am"
+    ],
+    "answer": "am not",
+    "accepted": [],
+    "rule_id": "g_a1_be",
+    "explanation": null,
+    "words": [
+      "from"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t1_09",
+    "topic_id": "a1_t1",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "Moscow is a big ___.",
+    "options": [
+      "city",
+      "friend",
+      "job",
+      "name"
+    ],
+    "answer": "city",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "city — город",
+    "words": [
+      "city"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t1_10",
+    "topic_id": "a1_t1",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "Spain is a ___ in Europe.",
+    "options": [
+      "country",
+      "city",
+      "student",
+      "teacher"
+    ],
+    "answer": "country",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "country — страна",
+    "words": [
+      "country"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t1_11",
+    "topic_id": "a1_t1",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "Anna works at a school. She is a ___.",
+    "options": [
+      "teacher",
+      "student",
+      "friend",
+      "country"
+    ],
+    "answer": "teacher",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "teacher — учитель",
+    "words": [
+      "teacher"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t1_12",
+    "topic_id": "a1_t1",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "vocabulary",
+    "prompt": "What is your ___? — My name is Tom.",
+    "options": [],
+    "answer": "name",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "name — имя",
+    "words": [
+      "name"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t1_13",
+    "topic_id": "a1_t1",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "I am twenty years ___.",
+    "options": [
+      "old",
+      "age",
+      "big",
+      "nice"
+    ],
+    "answer": "old",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "old — старый; (о возрасте) лет",
+    "words": [
+      "old"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t1_14",
+    "topic_id": "a1_t1",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "— Nice to meet you! — Nice to ___ you too!",
+    "options": [
+      "meet",
+      "from",
+      "job",
+      "be"
+    ],
+    "answer": "meet",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "meet — встречать, знакомиться",
+    "words": [
+      "nice",
+      "meet"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t1_15",
+    "topic_id": "a1_t1",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "Paul studies at university. He is a ___.",
+    "options": [
+      "student",
+      "teacher",
+      "job",
+      "country"
+    ],
+    "answer": "student",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "student — студент",
+    "words": [
+      "student"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t2_01",
+    "topic_id": "a1_t2",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "I ___ got two sisters.",
+    "options": [],
+    "answer": "have",
+    "accepted": [],
+    "rule_id": "g_a1_have_got",
+    "explanation": null,
+    "words": [
+      "sister"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t2_02",
+    "topic_id": "a1_t2",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "My brother ___ got a new phone.",
+    "options": [],
+    "answer": "has",
+    "accepted": [],
+    "rule_id": "g_a1_have_got",
+    "explanation": null,
+    "words": [
+      "brother"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t2_03",
+    "topic_id": "a1_t2",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "This is Anna. ___ father is a doctor.",
+    "options": [],
+    "answer": "Her",
+    "accepted": [],
+    "rule_id": "g_a1_have_got",
+    "explanation": null,
+    "words": [
+      "father"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t2_04",
+    "topic_id": "a1_t2",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "Tom and Kate have got a dog. ___ dog is big.",
+    "options": [],
+    "answer": "Their",
+    "accepted": [],
+    "rule_id": "g_a1_have_got",
+    "explanation": null,
+    "words": [
+      "big"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t2_05",
+    "topic_id": "a1_t2",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "vocabulary",
+    "prompt": "We cook in the ___.",
+    "options": [],
+    "answer": "kitchen",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "kitchen — кухня",
+    "words": [
+      "kitchen"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t2_06",
+    "topic_id": "a1_t2",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "vocabulary",
+    "prompt": "My mother's son is my ___.",
+    "options": [],
+    "answer": "brother",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "brother — брат",
+    "words": [
+      "mother",
+      "brother"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t2_07",
+    "topic_id": "a1_t2",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "She ___ got a big family.",
+    "options": [
+      "have",
+      "has",
+      "is",
+      "are"
+    ],
+    "answer": "has",
+    "accepted": [],
+    "rule_id": "g_a1_have_got",
+    "explanation": null,
+    "words": [
+      "family",
+      "big"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t2_08",
+    "topic_id": "a1_t2",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "Look at ___ photo here in my hand.",
+    "options": [
+      "this",
+      "that",
+      "these",
+      "those"
+    ],
+    "answer": "this",
+    "accepted": [],
+    "rule_id": "g_a1_have_got",
+    "explanation": "This — то, что рядом; that — то, что далеко.",
+    "words": [
+      "photo"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t2_09",
+    "topic_id": "a1_t2",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "Is ___ your house over there?",
+    "options": [
+      "this",
+      "that",
+      "these",
+      "it's"
+    ],
+    "answer": "that",
+    "accepted": [],
+    "rule_id": "g_a1_have_got",
+    "explanation": null,
+    "words": [
+      "house"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t2_10",
+    "topic_id": "a1_t2",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "My parents live in a big ___ with a garden.",
+    "options": [
+      "house",
+      "kitchen",
+      "photo",
+      "family"
+    ],
+    "answer": "house",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "house — дом",
+    "words": [
+      "house",
+      "big"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t2_11",
+    "topic_id": "a1_t2",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "translate",
+    "skill": "grammar",
+    "prompt": "У меня есть брат.",
+    "options": [],
+    "answer": "I have got a brother.",
+    "accepted": [
+      "I have a brother."
+    ],
+    "rule_id": "g_a1_have_got",
+    "explanation": null,
+    "words": [
+      "brother"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t2_12",
+    "topic_id": "a1_t2",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "translate",
+    "skill": "grammar",
+    "prompt": "Это моя комната.",
+    "options": [],
+    "answer": "This is my room.",
+    "accepted": [],
+    "rule_id": "g_a1_have_got",
+    "explanation": null,
+    "words": [
+      "room"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t2_13",
+    "topic_id": "a1_t2",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "translate",
+    "skill": "grammar",
+    "prompt": "Её квартира маленькая.",
+    "options": [],
+    "answer": "Her flat is small.",
+    "accepted": [
+      "Her apartment is small."
+    ],
+    "rule_id": "g_a1_have_got",
+    "explanation": null,
+    "words": [
+      "flat",
+      "small"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t2_14",
+    "topic_id": "a1_t2",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "order",
+    "skill": "grammar",
+    "prompt": "Соберите предложение.",
+    "options": [
+      "Have",
+      "a",
+      "sister",
+      "got",
+      "you"
+    ],
+    "answer": "Have you got a sister?",
+    "accepted": [],
+    "rule_id": "g_a1_have_got",
+    "explanation": null,
+    "words": [
+      "sister"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t2_15",
+    "topic_id": "a1_t2",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "order",
+    "skill": "grammar",
+    "prompt": "Соберите предложение.",
+    "options": [
+      "my",
+      "This",
+      "of",
+      "family",
+      "a",
+      "photo",
+      "is"
+    ],
+    "answer": "This is a photo of my family.",
+    "accepted": [],
+    "rule_id": "g_a1_have_got",
+    "explanation": null,
+    "words": [
+      "family",
+      "photo"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t2_01",
+    "topic_id": "a1_t2",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "___ you got a brother?",
+    "options": [
+      "Have",
+      "Has",
+      "Are",
+      "Do"
+    ],
+    "answer": "Have",
+    "accepted": [],
+    "rule_id": "g_a1_have_got",
+    "explanation": null,
+    "words": [
+      "brother"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t2_02",
+    "topic_id": "a1_t2",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "My sister ___ got a cat.",
+    "options": [
+      "have",
+      "has",
+      "is",
+      "are"
+    ],
+    "answer": "has",
+    "accepted": [],
+    "rule_id": "g_a1_have_got",
+    "explanation": null,
+    "words": [
+      "sister"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t2_03",
+    "topic_id": "a1_t2",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "They ___ got a small flat.",
+    "options": [],
+    "answer": "have",
+    "accepted": [],
+    "rule_id": "g_a1_have_got",
+    "explanation": null,
+    "words": [
+      "flat",
+      "small"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t2_04",
+    "topic_id": "a1_t2",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "This is my friend Max. ___ house is very big.",
+    "options": [
+      "His",
+      "Her",
+      "Their",
+      "My"
+    ],
+    "answer": "His",
+    "accepted": [],
+    "rule_id": "g_a1_have_got",
+    "explanation": null,
+    "words": [
+      "house",
+      "big"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t2_05",
+    "topic_id": "a1_t2",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "We love ___ family.",
+    "options": [
+      "our",
+      "we",
+      "us",
+      "ours"
+    ],
+    "answer": "our",
+    "accepted": [],
+    "rule_id": "g_a1_have_got",
+    "explanation": null,
+    "words": [
+      "family"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t2_06",
+    "topic_id": "a1_t2",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "— Has she got a car? — No, she ___.",
+    "options": [],
+    "answer": "hasn't",
+    "accepted": [
+      "has not"
+    ],
+    "rule_id": "g_a1_have_got",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t2_07",
+    "topic_id": "a1_t2",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "___ is my brother next to me in the photo.",
+    "options": [
+      "This",
+      "These",
+      "Those",
+      "Them"
+    ],
+    "answer": "This",
+    "accepted": [],
+    "rule_id": "g_a1_have_got",
+    "explanation": null,
+    "words": [
+      "brother",
+      "photo"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t2_08",
+    "topic_id": "a1_t2",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "I ___ got a dog. I have got a cat.",
+    "options": [
+      "haven't",
+      "hasn't",
+      "not have",
+      "don't"
+    ],
+    "answer": "haven't",
+    "accepted": [],
+    "rule_id": "g_a1_have_got",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t2_09",
+    "topic_id": "a1_t2",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "My father's daughter is my ___.",
+    "options": [
+      "sister",
+      "brother",
+      "mother",
+      "father"
+    ],
+    "answer": "sister",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "sister — сестра",
+    "words": [
+      "father",
+      "sister"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t2_10",
+    "topic_id": "a1_t2",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "I sleep in my ___.",
+    "options": [
+      "room",
+      "kitchen",
+      "photo",
+      "family"
+    ],
+    "answer": "room",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "room — комната",
+    "words": [
+      "room"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t2_11",
+    "topic_id": "a1_t2",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "The opposite of big is ___.",
+    "options": [
+      "small",
+      "nice",
+      "old",
+      "new"
+    ],
+    "answer": "small",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "small — маленький",
+    "words": [
+      "big",
+      "small"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t2_12",
+    "topic_id": "a1_t2",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "vocabulary",
+    "prompt": "My parents are my ___ and my father.",
+    "options": [],
+    "answer": "mother",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "mother — мать, мама",
+    "words": [
+      "mother",
+      "father"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t2_13",
+    "topic_id": "a1_t2",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "A ___ is a home in a big building with many homes.",
+    "options": [
+      "flat",
+      "house",
+      "kitchen",
+      "room"
+    ],
+    "answer": "flat",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "flat — квартира",
+    "words": [
+      "flat",
+      "big"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t2_14",
+    "topic_id": "a1_t2",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "Look at this ___! It's me at five years old.",
+    "options": [
+      "photo",
+      "family",
+      "kitchen",
+      "house"
+    ],
+    "answer": "photo",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "photo — фотография",
+    "words": [
+      "photo"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t2_15",
+    "topic_id": "a1_t2",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "A mother, a father and their children are a ___.",
+    "options": [
+      "family",
+      "house",
+      "flat",
+      "room"
+    ],
+    "answer": "family",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "family — семья",
+    "words": [
+      "mother",
+      "father",
+      "family"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t3_01",
+    "topic_id": "a1_t3",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "I would ___ a cup of tea, please.",
+    "options": [],
+    "answer": "like",
+    "accepted": [],
+    "rule_id": "g_a1_cafe",
+    "explanation": null,
+    "words": [
+      "tea",
+      "please"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t3_02",
+    "topic_id": "a1_t3",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "___ I have the menu, please?",
+    "options": [],
+    "answer": "Can",
+    "accepted": [
+      "Could",
+      "May"
+    ],
+    "rule_id": "g_a1_cafe",
+    "explanation": null,
+    "words": [
+      "menu",
+      "please"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t3_03",
+    "topic_id": "a1_t3",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "Can I have ___ water, please?",
+    "options": [],
+    "answer": "some",
+    "accepted": [],
+    "rule_id": "g_a1_cafe",
+    "explanation": null,
+    "words": [
+      "water",
+      "please"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t3_04",
+    "topic_id": "a1_t3",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "Have you got ___ milk?",
+    "options": [],
+    "answer": "any",
+    "accepted": [],
+    "rule_id": "g_a1_cafe",
+    "explanation": null,
+    "words": [
+      "milk"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t3_05",
+    "topic_id": "a1_t3",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "We haven't got ___ sugar.",
+    "options": [],
+    "answer": "any",
+    "accepted": [],
+    "rule_id": "g_a1_cafe",
+    "explanation": null,
+    "words": [
+      "sugar"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t3_06",
+    "topic_id": "a1_t3",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "vocabulary",
+    "prompt": "Can we have the ___, please? We want to pay.",
+    "options": [],
+    "answer": "bill",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "bill — счёт",
+    "words": [
+      "bill",
+      "please"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t3_07",
+    "topic_id": "a1_t3",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "I ___ like a sandwich.",
+    "options": [
+      "would",
+      "can",
+      "am",
+      "have"
+    ],
+    "answer": "would",
+    "accepted": [],
+    "rule_id": "g_a1_cafe",
+    "explanation": null,
+    "words": [
+      "sandwich"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t3_08",
+    "topic_id": "a1_t3",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "I'd like ___ tea, please.",
+    "options": [
+      "some",
+      "any",
+      "a few",
+      "many"
+    ],
+    "answer": "some",
+    "accepted": [],
+    "rule_id": "g_a1_cafe",
+    "explanation": null,
+    "words": [
+      "tea",
+      "please"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t3_09",
+    "topic_id": "a1_t3",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "The ___ brings us the menu.",
+    "options": [
+      "waiter",
+      "bill",
+      "sugar",
+      "menu"
+    ],
+    "answer": "waiter",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "waiter — официант",
+    "words": [
+      "menu",
+      "waiter"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t3_10",
+    "topic_id": "a1_t3",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "I am ___. Can I have a sandwich?",
+    "options": [
+      "hungry",
+      "sugar",
+      "tea",
+      "bill"
+    ],
+    "answer": "hungry",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "hungry — голодный",
+    "words": [
+      "sandwich",
+      "hungry"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t3_11",
+    "topic_id": "a1_t3",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "translate",
+    "skill": "grammar",
+    "prompt": "Можно мне кофе, пожалуйста?",
+    "options": [],
+    "answer": "Can I have a coffee, please?",
+    "accepted": [
+      "Can I have coffee, please?",
+      "Could I have a coffee, please?",
+      "Could I have coffee, please?"
+    ],
+    "rule_id": "g_a1_cafe",
+    "explanation": null,
+    "words": [
+      "coffee",
+      "please"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t3_12",
+    "topic_id": "a1_t3",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "translate",
+    "skill": "grammar",
+    "prompt": "Я бы хотел чай с молоком.",
+    "options": [],
+    "answer": "I would like tea with milk.",
+    "accepted": [
+      "I would like a tea with milk.",
+      "I would like some tea with milk."
+    ],
+    "rule_id": "g_a1_cafe",
+    "explanation": null,
+    "words": [
+      "tea",
+      "milk"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t3_13",
+    "topic_id": "a1_t3",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "translate",
+    "skill": "grammar",
+    "prompt": "У вас есть сэндвичи?",
+    "options": [],
+    "answer": "Have you got any sandwiches?",
+    "accepted": [
+      "Do you have any sandwiches?",
+      "Do you have sandwiches?",
+      "Have you got sandwiches?"
+    ],
+    "rule_id": "g_a1_cafe",
+    "explanation": null,
+    "words": [
+      "sandwich"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t3_14",
+    "topic_id": "a1_t3",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "order",
+    "skill": "grammar",
+    "prompt": "Соберите предложение.",
+    "options": [
+      "menu,",
+      "I",
+      "see",
+      "Can",
+      "the",
+      "please"
+    ],
+    "answer": "Can I see the menu, please?",
+    "accepted": [],
+    "rule_id": "g_a1_cafe",
+    "explanation": null,
+    "words": [
+      "menu",
+      "please"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a1_t3_15",
+    "topic_id": "a1_t3",
+    "level": "A1",
+    "pool": "exercise",
+    "type": "order",
+    "skill": "grammar",
+    "prompt": "Соберите предложение.",
+    "options": [
+      "I",
+      "glass",
+      "of",
+      "a",
+      "water",
+      "would",
+      "like"
+    ],
+    "answer": "I would like a glass of water.",
+    "accepted": [],
+    "rule_id": "g_a1_cafe",
+    "explanation": null,
+    "words": [
+      "water"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t3_01",
+    "topic_id": "a1_t3",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "___ I have a coffee, please?",
+    "options": [
+      "Can",
+      "Would",
+      "Am",
+      "Have"
+    ],
+    "answer": "Can",
+    "accepted": [],
+    "rule_id": "g_a1_cafe",
+    "explanation": null,
+    "words": [
+      "coffee",
+      "please"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t3_02",
+    "topic_id": "a1_t3",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "I ___ like a chicken sandwich.",
+    "options": [
+      "would",
+      "can",
+      "do",
+      "am"
+    ],
+    "answer": "would",
+    "accepted": [],
+    "rule_id": "g_a1_cafe",
+    "explanation": null,
+    "words": [
+      "sandwich"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t3_03",
+    "topic_id": "a1_t3",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "Have you got ___ cold drinks?",
+    "options": [
+      "any",
+      "some",
+      "a",
+      "much"
+    ],
+    "answer": "any",
+    "accepted": [],
+    "rule_id": "g_a1_cafe",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t3_04",
+    "topic_id": "a1_t3",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "I'd like ___ water, please.",
+    "options": [
+      "some",
+      "any",
+      "a",
+      "many"
+    ],
+    "answer": "some",
+    "accepted": [],
+    "rule_id": "g_a1_cafe",
+    "explanation": null,
+    "words": [
+      "water",
+      "please"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t3_05",
+    "topic_id": "a1_t3",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "We haven't got ___ cake today, sorry.",
+    "options": [],
+    "answer": "any",
+    "accepted": [],
+    "rule_id": "g_a1_cafe",
+    "explanation": null,
+    "words": [
+      "cake"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t3_06",
+    "topic_id": "a1_t3",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "___ we have the bill, please?",
+    "options": [],
+    "answer": "Can",
+    "accepted": [
+      "Could",
+      "May"
+    ],
+    "rule_id": "g_a1_cafe",
+    "explanation": null,
+    "words": [
+      "bill",
+      "please"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t3_07",
+    "topic_id": "a1_t3",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "— Would you like some tea? — Yes, ___.",
+    "options": [
+      "please",
+      "I would like",
+      "I like",
+      "I can"
+    ],
+    "answer": "please",
+    "accepted": [],
+    "rule_id": "g_a1_cafe",
+    "explanation": null,
+    "words": [
+      "tea",
+      "please"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t3_08",
+    "topic_id": "a1_t3",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "There isn't ___ sugar on the table.",
+    "options": [
+      "any",
+      "some",
+      "a",
+      "no"
+    ],
+    "answer": "any",
+    "accepted": [],
+    "rule_id": "g_a1_cafe",
+    "explanation": null,
+    "words": [
+      "sugar"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t3_09",
+    "topic_id": "a1_t3",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "You read the ___ to choose your food.",
+    "options": [
+      "menu",
+      "bill",
+      "waiter",
+      "cake"
+    ],
+    "answer": "menu",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "menu — меню",
+    "words": [
+      "menu"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t3_10",
+    "topic_id": "a1_t3",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "At the end you pay the ___.",
+    "options": [
+      "bill",
+      "menu",
+      "milk",
+      "water"
+    ],
+    "answer": "bill",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "bill — счёт",
+    "words": [
+      "bill"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t3_11",
+    "topic_id": "a1_t3",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "Coffee with ___, please. I like it white.",
+    "options": [
+      "milk",
+      "sugar",
+      "water",
+      "tea"
+    ],
+    "answer": "milk",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "milk — молоко",
+    "words": [
+      "coffee",
+      "milk",
+      "please"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t3_12",
+    "topic_id": "a1_t3",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "I like sweet tea with two spoons of ___.",
+    "options": [
+      "sugar",
+      "milk",
+      "water",
+      "coffee"
+    ],
+    "answer": "sugar",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "sugar — сахар",
+    "words": [
+      "tea",
+      "sugar"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t3_13",
+    "topic_id": "a1_t3",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "vocabulary",
+    "prompt": "Can I have a glass of ___? I am thirsty.",
+    "options": [],
+    "answer": "water",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "water — вода",
+    "words": [
+      "water"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t3_14",
+    "topic_id": "a1_t3",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "A ___ is bread with cheese or ham inside.",
+    "options": [
+      "sandwich",
+      "cake",
+      "menu",
+      "bill"
+    ],
+    "answer": "sandwich",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "sandwich — сэндвич, бутерброд",
+    "words": [
+      "sandwich"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a1_t3_15",
+    "topic_id": "a1_t3",
+    "level": "A1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "Can I have the menu, ___?",
+    "options": [
+      "please",
+      "hungry",
+      "waiter",
+      "bill"
+    ],
+    "answer": "please",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "please — пожалуйста (при просьбе)",
+    "words": [
+      "menu",
+      "please"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t1_01",
+    "topic_id": "a2_t1",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "She ___ (work) in a hospital.",
+    "options": [],
+    "answer": "works",
+    "accepted": [],
+    "rule_id": "g_a2_present_simple",
+    "explanation": null,
+    "words": [
+      "work"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t1_02",
+    "topic_id": "a2_t1",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "My brother ___ (go) to school by bus.",
+    "options": [],
+    "answer": "goes",
+    "accepted": [],
+    "rule_id": "g_a2_present_simple",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t1_03",
+    "topic_id": "a2_t1",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "___ you usually have breakfast at home?",
+    "options": [],
+    "answer": "Do",
+    "accepted": [],
+    "rule_id": "g_a2_present_simple",
+    "explanation": null,
+    "words": [
+      "breakfast",
+      "usually"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t1_04",
+    "topic_id": "a2_t1",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "He ___ (not / like) coffee.",
+    "options": [],
+    "answer": "doesn't like",
+    "accepted": [
+      "does not like"
+    ],
+    "rule_id": "g_a2_present_simple",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t1_05",
+    "topic_id": "a2_t1",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "vocabulary",
+    "prompt": "I get ___ at seven o'clock every day.",
+    "options": [],
+    "answer": "up",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "get up — вставать (с постели)",
+    "words": [
+      "get up"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t1_06",
+    "topic_id": "a2_t1",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "vocabulary",
+    "prompt": "We have ___ at one o'clock. I usually eat soup.",
+    "options": [],
+    "answer": "lunch",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "lunch — обед",
+    "words": [
+      "usually",
+      "lunch"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t1_07",
+    "topic_id": "a2_t1",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "Tom ___ to bed at eleven.",
+    "options": [
+      "go",
+      "goes",
+      "going",
+      "is go"
+    ],
+    "answer": "goes",
+    "accepted": [],
+    "rule_id": "g_a2_present_simple",
+    "explanation": null,
+    "words": [
+      "go to bed"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t1_08",
+    "topic_id": "a2_t1",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "Choose the correct sentence.",
+    "options": [
+      "I usually get up at seven.",
+      "I get usually up at seven.",
+      "I get up usually at seven.",
+      "Usually get I up at seven."
+    ],
+    "answer": "I usually get up at seven.",
+    "accepted": [],
+    "rule_id": "g_a2_present_simple",
+    "explanation": "Наречие частоты стоит перед основным глаголом.",
+    "words": [
+      "get up",
+      "usually"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t1_09",
+    "topic_id": "a2_t1",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "___ your sister work at the weekend?",
+    "options": [
+      "Does",
+      "Do",
+      "Is",
+      "Are"
+    ],
+    "answer": "Does",
+    "accepted": [],
+    "rule_id": "g_a2_present_simple",
+    "explanation": null,
+    "words": [
+      "weekend",
+      "work"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t1_10",
+    "topic_id": "a2_t1",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "I don't like to get up ___. I like to sleep.",
+    "options": [
+      "early",
+      "never",
+      "often",
+      "usually"
+    ],
+    "answer": "early",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "early — рано",
+    "words": [
+      "get up",
+      "early"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t1_11",
+    "topic_id": "a2_t1",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "translate",
+    "skill": "grammar",
+    "prompt": "Я обычно завтракаю в восемь.",
+    "options": [],
+    "answer": "I usually have breakfast at eight.",
+    "accepted": [
+      "I usually have breakfast at 8.",
+      "I usually eat breakfast at eight.",
+      "I usually eat breakfast at 8."
+    ],
+    "rule_id": "g_a2_present_simple",
+    "explanation": null,
+    "words": [
+      "breakfast",
+      "usually"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t1_12",
+    "topic_id": "a2_t1",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "translate",
+    "skill": "grammar",
+    "prompt": "Она никогда не пьёт кофе.",
+    "options": [],
+    "answer": "She never drinks coffee.",
+    "accepted": [],
+    "rule_id": "g_a2_present_simple",
+    "explanation": null,
+    "words": [
+      "never"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t1_13",
+    "topic_id": "a2_t1",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "translate",
+    "skill": "grammar",
+    "prompt": "Что ты делаешь на выходных?",
+    "options": [],
+    "answer": "What do you do at the weekend?",
+    "accepted": [
+      "What do you do on the weekend?",
+      "What do you do at weekends?",
+      "What do you do on weekends?"
+    ],
+    "rule_id": "g_a2_present_simple",
+    "explanation": null,
+    "words": [
+      "weekend"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t1_14",
+    "topic_id": "a2_t1",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "order",
+    "skill": "grammar",
+    "prompt": "Соберите предложение.",
+    "options": [
+      "always",
+      "up",
+      "He",
+      "early",
+      "gets"
+    ],
+    "answer": "He always gets up early.",
+    "accepted": [],
+    "rule_id": "g_a2_present_simple",
+    "explanation": null,
+    "words": [
+      "get up",
+      "always",
+      "early"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t1_15",
+    "topic_id": "a2_t1",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "order",
+    "skill": "grammar",
+    "prompt": "Соберите предложение.",
+    "options": [
+      "you",
+      "Saturdays",
+      "Do",
+      "work",
+      "on"
+    ],
+    "answer": "Do you work on Saturdays?",
+    "accepted": [],
+    "rule_id": "g_a2_present_simple",
+    "explanation": null,
+    "words": [
+      "work"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t1_01",
+    "topic_id": "a2_t1",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "My father ___ in a bank.",
+    "options": [
+      "works",
+      "work",
+      "working",
+      "is work"
+    ],
+    "answer": "works",
+    "accepted": [],
+    "rule_id": "g_a2_present_simple",
+    "explanation": null,
+    "words": [
+      "work"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t1_02",
+    "topic_id": "a2_t1",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "___ she like tea?",
+    "options": [
+      "Does",
+      "Do",
+      "Is",
+      "Has"
+    ],
+    "answer": "Does",
+    "accepted": [],
+    "rule_id": "g_a2_present_simple",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t1_03",
+    "topic_id": "a2_t1",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "They ___ watch TV in the morning.",
+    "options": [
+      "don't",
+      "doesn't",
+      "isn't",
+      "not"
+    ],
+    "answer": "don't",
+    "accepted": [],
+    "rule_id": "g_a2_present_simple",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t1_04",
+    "topic_id": "a2_t1",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "Anna ___ (study) English every day.",
+    "options": [],
+    "answer": "studies",
+    "accepted": [],
+    "rule_id": "g_a2_present_simple",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t1_05",
+    "topic_id": "a2_t1",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "He ___ (watch) films at the weekend.",
+    "options": [],
+    "answer": "watches",
+    "accepted": [],
+    "rule_id": "g_a2_present_simple",
+    "explanation": null,
+    "words": [
+      "weekend"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t1_06",
+    "topic_id": "a2_t1",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "Choose the correct sentence.",
+    "options": [
+      "She is always late.",
+      "She always is late.",
+      "Always she late is.",
+      "She is late always is."
+    ],
+    "answer": "She is always late.",
+    "accepted": [],
+    "rule_id": "g_a2_present_simple",
+    "explanation": null,
+    "words": [
+      "always"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t1_07",
+    "topic_id": "a2_t1",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "— Do you like coffee? — No, I ___.",
+    "options": [
+      "don't",
+      "doesn't",
+      "am not",
+      "not"
+    ],
+    "answer": "don't",
+    "accepted": [],
+    "rule_id": "g_a2_present_simple",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t1_08",
+    "topic_id": "a2_t1",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "We ___ (not / go) to school on Sunday.",
+    "options": [],
+    "answer": "don't go",
+    "accepted": [
+      "do not go"
+    ],
+    "rule_id": "g_a2_present_simple",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t1_09",
+    "topic_id": "a2_t1",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "I eat ___ in the morning.",
+    "options": [
+      "breakfast",
+      "lunch",
+      "weekend",
+      "bed"
+    ],
+    "answer": "breakfast",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "breakfast — завтрак",
+    "words": [
+      "breakfast"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t1_10",
+    "topic_id": "a2_t1",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "Saturday and Sunday are the ___.",
+    "options": [
+      "weekend",
+      "breakfast",
+      "lunch",
+      "work"
+    ],
+    "answer": "weekend",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "weekend — выходные",
+    "words": [
+      "weekend"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t1_11",
+    "topic_id": "a2_t1",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "I ___ eat meat. I am a vegetarian.",
+    "options": [
+      "never",
+      "always",
+      "usually",
+      "often"
+    ],
+    "answer": "never",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "never — никогда",
+    "words": [
+      "get up",
+      "never"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t1_12",
+    "topic_id": "a2_t1",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "I play tennis two or three times a week. I play it ___.",
+    "options": [
+      "often",
+      "never",
+      "early",
+      "always"
+    ],
+    "answer": "often",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "often — часто",
+    "words": [
+      "often"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t1_13",
+    "topic_id": "a2_t1",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "She goes to ___ at 10 p.m. because she gets up at 6.",
+    "options": [
+      "bed",
+      "work",
+      "lunch",
+      "breakfast"
+    ],
+    "answer": "bed",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "go to bed — ложиться спать",
+    "words": [
+      "get up",
+      "go to bed"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t1_14",
+    "topic_id": "a2_t1",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "vocabulary",
+    "prompt": "It's 6 a.m. You get up very ___!",
+    "options": [],
+    "answer": "early",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "early — рано",
+    "words": [
+      "get up",
+      "early"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t1_15",
+    "topic_id": "a2_t1",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "I eat fish only once or twice a month. I eat it ___.",
+    "options": [
+      "sometimes",
+      "always",
+      "never",
+      "usually"
+    ],
+    "answer": "sometimes",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "sometimes — иногда",
+    "words": [
+      "sometimes"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t2_01",
+    "topic_id": "a2_t2",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "Look! The dog ___ (run) after a ball.",
+    "options": [],
+    "answer": "is running",
+    "accepted": [],
+    "rule_id": "g_a2_present_continuous",
+    "explanation": null,
+    "words": [
+      "dog",
+      "run"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t2_02",
+    "topic_id": "a2_t2",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "I ___ (sit) on a bench now.",
+    "options": [],
+    "answer": "am sitting",
+    "accepted": [],
+    "rule_id": "g_a2_present_continuous",
+    "explanation": null,
+    "words": [
+      "bench"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t2_03",
+    "topic_id": "a2_t2",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "There ___ three squirrels in the tree.",
+    "options": [],
+    "answer": "are",
+    "accepted": [],
+    "rule_id": "g_a2_present_continuous",
+    "explanation": null,
+    "words": [
+      "squirrel"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t2_04",
+    "topic_id": "a2_t2",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "There ___ a food stall near the gate.",
+    "options": [],
+    "answer": "is",
+    "accepted": [],
+    "rule_id": "g_a2_present_continuous",
+    "explanation": null,
+    "words": [
+      "food stall"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t2_05",
+    "topic_id": "a2_t2",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "vocabulary",
+    "prompt": "It's ___ today. Let's go to the park without coats.",
+    "options": [],
+    "answer": "warm",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "warm — тёплый",
+    "words": [
+      "warm"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t2_06",
+    "topic_id": "a2_t2",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "vocabulary",
+    "prompt": "The children want some ice ___.",
+    "options": [],
+    "answer": "cream",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "ice cream — мороженое",
+    "words": [
+      "ice cream"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t2_07",
+    "topic_id": "a2_t2",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "What ___ you doing in the park?",
+    "options": [
+      "are",
+      "is",
+      "do",
+      "does"
+    ],
+    "answer": "are",
+    "accepted": [],
+    "rule_id": "g_a2_present_continuous",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t2_08",
+    "topic_id": "a2_t2",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "Listen! The birds ___.",
+    "options": [
+      "are singing",
+      "sing now",
+      "is singing",
+      "singing"
+    ],
+    "answer": "are singing",
+    "accepted": [],
+    "rule_id": "g_a2_present_continuous",
+    "explanation": null,
+    "words": [
+      "bird"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t2_09",
+    "topic_id": "a2_t2",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "___ a bench under the tree?",
+    "options": [
+      "Is there",
+      "Are there",
+      "There is",
+      "It is"
+    ],
+    "answer": "Is there",
+    "accepted": [],
+    "rule_id": "g_a2_present_continuous",
+    "explanation": null,
+    "words": [
+      "bench"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t2_10",
+    "topic_id": "a2_t2",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "There is no sun and the trees are moving. It is ___.",
+    "options": [
+      "windy",
+      "sunny",
+      "warm",
+      "jogging"
+    ],
+    "answer": "windy",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "windy — ветреный",
+    "words": [
+      "windy"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t2_11",
+    "topic_id": "a2_t2",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "translate",
+    "skill": "grammar",
+    "prompt": "Смотри, белка ест орех!",
+    "options": [],
+    "answer": "Look, a squirrel is eating a nut!",
+    "accepted": [
+      "Look! A squirrel is eating a nut!",
+      "Look, the squirrel is eating a nut!"
+    ],
+    "rule_id": "g_a2_present_continuous",
+    "explanation": null,
+    "words": [
+      "squirrel"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t2_12",
+    "topic_id": "a2_t2",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "translate",
+    "skill": "grammar",
+    "prompt": "В парке много людей.",
+    "options": [],
+    "answer": "There are a lot of people in the park.",
+    "accepted": [
+      "There are many people in the park.",
+      "There are lots of people in the park."
+    ],
+    "rule_id": "g_a2_present_continuous",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t2_13",
+    "topic_id": "a2_t2",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "translate",
+    "skill": "grammar",
+    "prompt": "Сейчас я гуляю с собакой.",
+    "options": [],
+    "answer": "I am walking my dog now.",
+    "accepted": [
+      "I am walking the dog now.",
+      "I am walking with my dog now.",
+      "Now I am walking my dog.",
+      "I am walking with the dog now."
+    ],
+    "rule_id": "g_a2_present_continuous",
+    "explanation": null,
+    "words": [
+      "dog"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t2_14",
+    "topic_id": "a2_t2",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "order",
+    "skill": "grammar",
+    "prompt": "Соберите предложение.",
+    "options": [
+      "doing",
+      "What",
+      "are",
+      "today",
+      "you"
+    ],
+    "answer": "What are you doing today?",
+    "accepted": [],
+    "rule_id": "g_a2_present_continuous",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t2_15",
+    "topic_id": "a2_t2",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "order",
+    "skill": "grammar",
+    "prompt": "Соберите предложение.",
+    "options": [
+      "is",
+      "reading",
+      "The",
+      "newspaper",
+      "a",
+      "man"
+    ],
+    "answer": "The man is reading a newspaper.",
+    "accepted": [],
+    "rule_id": "g_a2_present_continuous",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t2_01",
+    "topic_id": "a2_t2",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "Look! A man ___ in the lake.",
+    "options": [
+      "is swimming",
+      "swims",
+      "swim",
+      "are swimming"
+    ],
+    "answer": "is swimming",
+    "accepted": [],
+    "rule_id": "g_a2_present_continuous",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t2_02",
+    "topic_id": "a2_t2",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "There ___ two dogs on the grass.",
+    "options": [
+      "are",
+      "is",
+      "be",
+      "am"
+    ],
+    "answer": "are",
+    "accepted": [],
+    "rule_id": "g_a2_present_continuous",
+    "explanation": null,
+    "words": [
+      "dog"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t2_03",
+    "topic_id": "a2_t2",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "We ___ (eat) ice cream right now.",
+    "options": [],
+    "answer": "are eating",
+    "accepted": [],
+    "rule_id": "g_a2_present_continuous",
+    "explanation": null,
+    "words": [
+      "ice cream"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t2_04",
+    "topic_id": "a2_t2",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "— Is it raining? — No, it ___.",
+    "options": [
+      "isn't",
+      "doesn't",
+      "aren't",
+      "not"
+    ],
+    "answer": "isn't",
+    "accepted": [],
+    "rule_id": "g_a2_present_continuous",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t2_05",
+    "topic_id": "a2_t2",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "___ there a café in this park?",
+    "options": [],
+    "answer": "Is",
+    "accepted": [],
+    "rule_id": "g_a2_present_continuous",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t2_06",
+    "topic_id": "a2_t2",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "She can't talk now. She ___.",
+    "options": [
+      "is running",
+      "runs",
+      "run",
+      "are running"
+    ],
+    "answer": "is running",
+    "accepted": [],
+    "rule_id": "g_a2_present_continuous",
+    "explanation": null,
+    "words": [
+      "run"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t2_07",
+    "topic_id": "a2_t2",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "There ___ a lot of birds today.",
+    "options": [],
+    "answer": "are",
+    "accepted": [],
+    "rule_id": "g_a2_present_continuous",
+    "explanation": null,
+    "words": [
+      "bird"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t2_08",
+    "topic_id": "a2_t2",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "Choose the correct sentence.",
+    "options": [
+      "People are jogging in the park.",
+      "People is jogging in the park.",
+      "People jogging in the park are.",
+      "People are jog in the park."
+    ],
+    "answer": "People are jogging in the park.",
+    "accepted": [],
+    "rule_id": "g_a2_present_continuous",
+    "explanation": null,
+    "words": [
+      "jogging"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t2_09",
+    "topic_id": "a2_t2",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "The sun is shining. It is ___.",
+    "options": [
+      "sunny",
+      "windy",
+      "rainy",
+      "cold"
+    ],
+    "answer": "sunny",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "sunny — солнечный",
+    "words": [
+      "sunny"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t2_10",
+    "topic_id": "a2_t2",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "A small brown animal with a big tail lives in trees. It is a ___.",
+    "options": [
+      "squirrel",
+      "dog",
+      "bird",
+      "bench"
+    ],
+    "answer": "squirrel",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "squirrel — белка",
+    "words": [
+      "squirrel"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t2_11",
+    "topic_id": "a2_t2",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "You sit on a ___ in the park.",
+    "options": [
+      "bench",
+      "bird",
+      "stall",
+      "dog"
+    ],
+    "answer": "bench",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "bench — скамейка",
+    "words": [
+      "bench"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t2_12",
+    "topic_id": "a2_t2",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "You can buy a hot dog at the food ___.",
+    "options": [
+      "stall",
+      "bench",
+      "weather",
+      "jogging"
+    ],
+    "answer": "stall",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "food stall — ларёк с едой",
+    "words": [
+      "dog",
+      "food stall"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t2_13",
+    "topic_id": "a2_t2",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "vocabulary",
+    "prompt": "What is the ___ like today? — It's sunny.",
+    "options": [],
+    "answer": "weather",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "weather — погода",
+    "words": [
+      "weather",
+      "sunny"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t2_14",
+    "topic_id": "a2_t2",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "Every morning I go ___ in the park to keep fit.",
+    "options": [
+      "jogging",
+      "weather",
+      "bench",
+      "windy"
+    ],
+    "answer": "jogging",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "jogging — бег трусцой, пробежка",
+    "words": [
+      "jogging"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t2_15",
+    "topic_id": "a2_t2",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "It's 25 degrees. It's nice and ___.",
+    "options": [
+      "warm",
+      "windy",
+      "cold",
+      "ice"
+    ],
+    "answer": "warm",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "warm — тёплый",
+    "words": [
+      "warm"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t3_01",
+    "topic_id": "a2_t3",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "Last Saturday we ___ (go) to the museum.",
+    "options": [],
+    "answer": "went",
+    "accepted": [],
+    "rule_id": "g_a2_past_simple",
+    "explanation": null,
+    "words": [
+      "museum",
+      "last"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t3_02",
+    "topic_id": "a2_t3",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "I ___ (visit) my grandmother yesterday.",
+    "options": [],
+    "answer": "visited",
+    "accepted": [],
+    "rule_id": "g_a2_past_simple",
+    "explanation": null,
+    "words": [
+      "visit",
+      "yesterday"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t3_03",
+    "topic_id": "a2_t3",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "___ you see the concert last night?",
+    "options": [],
+    "answer": "Did",
+    "accepted": [],
+    "rule_id": "g_a2_past_simple",
+    "explanation": null,
+    "words": [
+      "last",
+      "concert",
+      "see"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t3_04",
+    "topic_id": "a2_t3",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "She ___ (not / buy) the tickets.",
+    "options": [],
+    "answer": "didn't buy",
+    "accepted": [
+      "did not buy"
+    ],
+    "rule_id": "g_a2_past_simple",
+    "explanation": null,
+    "words": [
+      "ticket",
+      "buy"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t3_05",
+    "topic_id": "a2_t3",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "vocabulary",
+    "prompt": "I saw that film two weeks ___.",
+    "options": [],
+    "answer": "ago",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "ago — назад",
+    "words": [
+      "ago"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t3_06",
+    "topic_id": "a2_t3",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "vocabulary",
+    "prompt": "We bought ___ for the train online.",
+    "options": [],
+    "answer": "tickets",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "ticket — билет",
+    "words": [
+      "ticket"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t3_07",
+    "topic_id": "a2_t3",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "Yesterday I ___ a new phone.",
+    "options": [
+      "bought",
+      "buyed",
+      "buy",
+      "buys"
+    ],
+    "answer": "bought",
+    "accepted": [],
+    "rule_id": "g_a2_past_simple",
+    "explanation": "buy — неправильный глагол: buy — bought.",
+    "words": [
+      "yesterday"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t3_08",
+    "topic_id": "a2_t3",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "Did you ___ your friends last weekend?",
+    "options": [
+      "see",
+      "saw",
+      "seen",
+      "sees"
+    ],
+    "answer": "see",
+    "accepted": [],
+    "rule_id": "g_a2_past_simple",
+    "explanation": "После did глагол стоит в начальной форме.",
+    "words": [
+      "last",
+      "see"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t3_09",
+    "topic_id": "a2_t3",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "We ___ at home on Sunday. It was raining.",
+    "options": [
+      "stayed",
+      "stay",
+      "staied",
+      "are staying"
+    ],
+    "answer": "stayed",
+    "accepted": [],
+    "rule_id": "g_a2_past_simple",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t3_10",
+    "topic_id": "a2_t3",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "After the long trip I was very ___.",
+    "options": [
+      "tired",
+      "last",
+      "ago",
+      "ticket"
+    ],
+    "answer": "tired",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "tired — уставший",
+    "words": [
+      "trip",
+      "tired"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t3_11",
+    "topic_id": "a2_t3",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "translate",
+    "skill": "grammar",
+    "prompt": "В субботу мы ходили в кино.",
+    "options": [],
+    "answer": "We went to the cinema on Saturday.",
+    "accepted": [
+      "On Saturday we went to the cinema.",
+      "We went to the movies on Saturday.",
+      "On Saturday we went to the movies."
+    ],
+    "rule_id": "g_a2_past_simple",
+    "explanation": null,
+    "words": [
+      "cinema"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t3_12",
+    "topic_id": "a2_t3",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "translate",
+    "skill": "grammar",
+    "prompt": "Я не видел его вчера.",
+    "options": [],
+    "answer": "I didn't see him yesterday.",
+    "accepted": [
+      "I did not see him yesterday.",
+      "Yesterday I didn't see him."
+    ],
+    "rule_id": "g_a2_past_simple",
+    "explanation": null,
+    "words": [
+      "yesterday",
+      "see"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t3_13",
+    "topic_id": "a2_t3",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "translate",
+    "skill": "grammar",
+    "prompt": "Как прошли твои выходные?",
+    "options": [],
+    "answer": "How was your weekend?",
+    "accepted": [],
+    "rule_id": "g_a2_past_simple",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t3_14",
+    "topic_id": "a2_t3",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "order",
+    "skill": "grammar",
+    "prompt": "Соберите предложение.",
+    "options": [
+      "Where",
+      "last",
+      "you",
+      "weekend",
+      "did",
+      "go"
+    ],
+    "answer": "Where did you go last weekend?",
+    "accepted": [],
+    "rule_id": "g_a2_past_simple",
+    "explanation": null,
+    "words": [
+      "last"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_a2_t3_15",
+    "topic_id": "a2_t3",
+    "level": "A2",
+    "pool": "exercise",
+    "type": "order",
+    "skill": "grammar",
+    "prompt": "Соберите предложение.",
+    "options": [
+      "an",
+      "They",
+      "castle",
+      "old",
+      "visited"
+    ],
+    "answer": "They visited an old castle.",
+    "accepted": [],
+    "rule_id": "g_a2_past_simple",
+    "explanation": null,
+    "words": [
+      "visit"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t3_01",
+    "topic_id": "a2_t3",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "Last summer we ___ to Spain.",
+    "options": [
+      "went",
+      "go",
+      "goed",
+      "gone"
+    ],
+    "answer": "went",
+    "accepted": [],
+    "rule_id": "g_a2_past_simple",
+    "explanation": null,
+    "words": [
+      "last"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t3_02",
+    "topic_id": "a2_t3",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "___ you like the film yesterday?",
+    "options": [
+      "Did",
+      "Do",
+      "Were",
+      "Was"
+    ],
+    "answer": "Did",
+    "accepted": [],
+    "rule_id": "g_a2_past_simple",
+    "explanation": null,
+    "words": [
+      "yesterday"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t3_03",
+    "topic_id": "a2_t3",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "I ___ (play) football last Sunday.",
+    "options": [],
+    "answer": "played",
+    "accepted": [],
+    "rule_id": "g_a2_past_simple",
+    "explanation": null,
+    "words": [
+      "last"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t3_04",
+    "topic_id": "a2_t3",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "He ___ (see) a famous actor at the airport.",
+    "options": [],
+    "answer": "saw",
+    "accepted": [],
+    "rule_id": "g_a2_past_simple",
+    "explanation": null,
+    "words": [
+      "see"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t3_05",
+    "topic_id": "a2_t3",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "We didn't ___ the museum. It was closed.",
+    "options": [
+      "visit",
+      "visited",
+      "visits",
+      "visiting"
+    ],
+    "answer": "visit",
+    "accepted": [],
+    "rule_id": "g_a2_past_simple",
+    "explanation": null,
+    "words": [
+      "museum",
+      "visit"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t3_06",
+    "topic_id": "a2_t3",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "— Did she call you? — No, she ___.",
+    "options": [
+      "didn't",
+      "doesn't",
+      "wasn't",
+      "not"
+    ],
+    "answer": "didn't",
+    "accepted": [],
+    "rule_id": "g_a2_past_simple",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t3_07",
+    "topic_id": "a2_t3",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "They ___ (buy) souvenirs in the old town.",
+    "options": [],
+    "answer": "bought",
+    "accepted": [],
+    "rule_id": "g_a2_past_simple",
+    "explanation": null,
+    "words": [
+      "buy"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t3_08",
+    "topic_id": "a2_t3",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "Choose the correct sentence.",
+    "options": [
+      "I saw her two days ago.",
+      "I see her two days ago.",
+      "I saw her ago two days.",
+      "I seed her two days ago."
+    ],
+    "answer": "I saw her two days ago.",
+    "accepted": [],
+    "rule_id": "g_a2_past_simple",
+    "explanation": null,
+    "words": [
+      "ago"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t3_09",
+    "topic_id": "a2_t3",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "You need a ___ to get on the train.",
+    "options": [
+      "ticket",
+      "museum",
+      "trip",
+      "concert"
+    ],
+    "answer": "ticket",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "ticket — билет",
+    "words": [
+      "ticket"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t3_10",
+    "topic_id": "a2_t3",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "We looked at old paintings in the ___.",
+    "options": [
+      "museum",
+      "cinema",
+      "ticket",
+      "trip"
+    ],
+    "answer": "museum",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "museum — музей",
+    "words": [
+      "museum"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t3_11",
+    "topic_id": "a2_t3",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "Today is Monday. ___ was Sunday.",
+    "options": [
+      "Yesterday",
+      "Last",
+      "Ago",
+      "Tomorrow"
+    ],
+    "answer": "Yesterday",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "yesterday — вчера",
+    "words": [
+      "yesterday"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t3_12",
+    "topic_id": "a2_t3",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "vocabulary",
+    "prompt": "I didn't go out on Saturday. I was too ___.",
+    "options": [],
+    "answer": "tired",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "tired — уставший",
+    "words": [
+      "tired"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t3_13",
+    "topic_id": "a2_t3",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "We watched a new film at the ___.",
+    "options": [
+      "cinema",
+      "museum",
+      "concert",
+      "ticket"
+    ],
+    "answer": "cinema",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "cinema — кинотеатр, кино",
+    "words": [
+      "cinema"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t3_14",
+    "topic_id": "a2_t3",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "My favourite band played a great ___ last night.",
+    "options": [
+      "concert",
+      "museum",
+      "trip",
+      "ticket"
+    ],
+    "answer": "concert",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "concert — концерт",
+    "words": [
+      "last",
+      "concert"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_a2_t3_15",
+    "topic_id": "a2_t3",
+    "level": "A2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "Our ___ to the mountains was three days long.",
+    "options": [
+      "trip",
+      "ticket",
+      "cinema",
+      "yesterday"
+    ],
+    "answer": "trip",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "trip — поездка",
+    "words": [
+      "trip"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t1_01",
+    "topic_id": "b1_t1",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "I ___ (be) to Italy three times.",
+    "options": [],
+    "answer": "have been",
+    "accepted": [],
+    "rule_id": "g_b1_present_perfect",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t1_02",
+    "topic_id": "b1_t1",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "She ___ (visit) London in 2022.",
+    "options": [],
+    "answer": "visited",
+    "accepted": [],
+    "rule_id": "g_b1_present_perfect",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t1_03",
+    "topic_id": "b1_t1",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "Have you ___ (see) the Eiffel Tower?",
+    "options": [],
+    "answer": "seen",
+    "accepted": [],
+    "rule_id": "g_b1_present_perfect",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t1_04",
+    "topic_id": "b1_t1",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "We haven't booked the hotel ___.",
+    "options": [],
+    "answer": "yet",
+    "accepted": [],
+    "rule_id": "g_b1_present_perfect",
+    "explanation": null,
+    "words": [
+      "yet",
+      "book"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t1_05",
+    "topic_id": "b1_t1",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "vocabulary",
+    "prompt": "Have you ___ been to China? — Yes, once.",
+    "options": [],
+    "answer": "ever",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "ever — когда-либо",
+    "words": [
+      "ever"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t1_06",
+    "topic_id": "b1_t1",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "vocabulary",
+    "prompt": "My ___ was too heavy, so I paid extra at the airport.",
+    "options": [],
+    "answer": "luggage",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "luggage — багаж",
+    "words": [
+      "luggage"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t1_07",
+    "topic_id": "b1_t1",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "I ___ my passport. I can't find it anywhere!",
+    "options": [
+      "have lost",
+      "have losed",
+      "lose",
+      "am losing"
+    ],
+    "answer": "have lost",
+    "accepted": [],
+    "rule_id": "g_b1_present_perfect",
+    "explanation": "The result matters now and no time is given, so we use the Present Perfect.",
+    "words": [
+      "passport"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t1_08",
+    "topic_id": "b1_t1",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "When ___ you arrive in Madrid?",
+    "options": [
+      "did",
+      "have",
+      "has",
+      "do"
+    ],
+    "answer": "did",
+    "accepted": [],
+    "rule_id": "g_b1_present_perfect",
+    "explanation": "A question with 'when' asks about a finished time, so we use the Past Simple.",
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t1_09",
+    "topic_id": "b1_t1",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "They ___ abroad last summer.",
+    "options": [
+      "went",
+      "have gone",
+      "have been",
+      "go"
+    ],
+    "answer": "went",
+    "accepted": [],
+    "rule_id": "g_b1_present_perfect",
+    "explanation": null,
+    "words": [
+      "abroad"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t1_10",
+    "topic_id": "b1_t1",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "Our flight had a three-hour ___ because of the snow.",
+    "options": [
+      "delay",
+      "destination",
+      "journey",
+      "luggage"
+    ],
+    "answer": "delay",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "delay — задержка",
+    "words": [
+      "flight",
+      "delay"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t1_11",
+    "topic_id": "b1_t1",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "translate",
+    "skill": "grammar",
+    "prompt": "Я никогда не был за границей.",
+    "options": [],
+    "answer": "I have never been abroad.",
+    "accepted": [],
+    "rule_id": "g_b1_present_perfect",
+    "explanation": null,
+    "words": [
+      "abroad",
+      "ever"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t1_12",
+    "topic_id": "b1_t1",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "translate",
+    "skill": "grammar",
+    "prompt": "Мы уже забронировали билеты.",
+    "options": [],
+    "answer": "We have already booked the tickets.",
+    "accepted": [
+      "We have already booked tickets."
+    ],
+    "rule_id": "g_b1_present_perfect",
+    "explanation": null,
+    "words": [
+      "already",
+      "book"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t1_13",
+    "topic_id": "b1_t1",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "translate",
+    "skill": "grammar",
+    "prompt": "Когда вы вернулись из поездки?",
+    "options": [],
+    "answer": "When did you come back from the trip?",
+    "accepted": [
+      "When did you return from the trip?",
+      "When did you come back from your trip?",
+      "When did you return from your trip?"
+    ],
+    "rule_id": "g_b1_present_perfect",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t1_14",
+    "topic_id": "b1_t1",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "order",
+    "skill": "grammar",
+    "prompt": "Put the words in order.",
+    "options": [
+      "ever",
+      "you",
+      "Have",
+      "train",
+      "travelled",
+      "by"
+    ],
+    "answer": "Have you ever travelled by train?",
+    "accepted": [],
+    "rule_id": "g_b1_present_perfect",
+    "explanation": null,
+    "words": [
+      "ever"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t1_15",
+    "topic_id": "b1_t1",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "order",
+    "skill": "grammar",
+    "prompt": "Put the words in order.",
+    "options": [
+      "never",
+      "my",
+      "lost",
+      "have",
+      "I",
+      "luggage"
+    ],
+    "answer": "I have never lost my luggage.",
+    "accepted": [],
+    "rule_id": "g_b1_present_perfect",
+    "explanation": null,
+    "words": [
+      "luggage",
+      "ever"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t1_01",
+    "topic_id": "b1_t1",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "I ___ to Japan. I'd love to go there one day.",
+    "options": [
+      "have never been",
+      "never went",
+      "was never",
+      "have never gone to"
+    ],
+    "answer": "have never been",
+    "accepted": [],
+    "rule_id": "g_b1_present_perfect",
+    "explanation": null,
+    "words": [
+      "ever"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t1_02",
+    "topic_id": "b1_t1",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "He ___ to Paris two years ago.",
+    "options": [
+      "went",
+      "has gone",
+      "has been",
+      "goes"
+    ],
+    "answer": "went",
+    "accepted": [],
+    "rule_id": "g_b1_present_perfect",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t1_03",
+    "topic_id": "b1_t1",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "___ you ever tried Thai food?",
+    "options": [],
+    "answer": "Have",
+    "accepted": [],
+    "rule_id": "g_b1_present_perfect",
+    "explanation": null,
+    "words": [
+      "ever"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t1_04",
+    "topic_id": "b1_t1",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "She has just ___ (arrive) at the airport.",
+    "options": [],
+    "answer": "arrived",
+    "accepted": [],
+    "rule_id": "g_b1_present_perfect",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t1_05",
+    "topic_id": "b1_t1",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "— Have you packed your bag? — Not ___.",
+    "options": [
+      "yet",
+      "already",
+      "ever",
+      "ago"
+    ],
+    "answer": "yet",
+    "accepted": [],
+    "rule_id": "g_b1_present_perfect",
+    "explanation": null,
+    "words": [
+      "yet"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t1_06",
+    "topic_id": "b1_t1",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "We ___ in a beautiful hotel last week.",
+    "options": [
+      "stayed",
+      "have stayed",
+      "stay",
+      "have been staying"
+    ],
+    "answer": "stayed",
+    "accepted": [],
+    "rule_id": "g_b1_present_perfect",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t1_07",
+    "topic_id": "b1_t1",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "I have ___ (fly) on a plane only once.",
+    "options": [],
+    "answer": "flown",
+    "accepted": [],
+    "rule_id": "g_b1_present_perfect",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t1_08",
+    "topic_id": "b1_t1",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "Choose the correct sentence.",
+    "options": [
+      "I have visited Rome in 2020.",
+      "I visited Rome in 2020.",
+      "I have visit Rome in 2020.",
+      "I visiting Rome in 2020."
+    ],
+    "answer": "I visited Rome in 2020.",
+    "accepted": [],
+    "rule_id": "g_b1_present_perfect",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t1_09",
+    "topic_id": "b1_t1",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "You need a ___ to travel to another country.",
+    "options": [
+      "passport",
+      "luggage",
+      "flight",
+      "delay"
+    ],
+    "answer": "passport",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "passport — паспорт",
+    "words": [
+      "passport"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t1_10",
+    "topic_id": "b1_t1",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "If you live or travel in another country, you are ___.",
+    "options": [
+      "abroad",
+      "already",
+      "ever",
+      "yet"
+    ],
+    "answer": "abroad",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "abroad — за границей, за границу",
+    "words": [
+      "abroad"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t1_11",
+    "topic_id": "b1_t1",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "We spent the day ___: we saw the cathedral and the old bridge.",
+    "options": [
+      "sightseeing",
+      "booking",
+      "flying",
+      "delaying"
+    ],
+    "answer": "sightseeing",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "sightseeing — осмотр достопримечательностей",
+    "words": [
+      "sightseeing"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t1_12",
+    "topic_id": "b1_t1",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "vocabulary",
+    "prompt": "I want to ___ a room in a hotel for three nights.",
+    "options": [],
+    "answer": "book",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "book — бронировать",
+    "words": [
+      "book"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t1_13",
+    "topic_id": "b1_t1",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "Bags and suitcases that you take on a trip are your ___.",
+    "options": [
+      "luggage",
+      "passport",
+      "flight",
+      "journey"
+    ],
+    "answer": "luggage",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "luggage — багаж",
+    "words": [
+      "luggage"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t1_14",
+    "topic_id": "b1_t1",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "The ___ from Moscow to Beijing by train takes six days.",
+    "options": [
+      "journey",
+      "flight",
+      "delay",
+      "luggage"
+    ],
+    "answer": "journey",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "journey — поездка, путь",
+    "words": [
+      "journey"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t1_15",
+    "topic_id": "b1_t1",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "Barcelona is our final ___. We arrive there on Friday.",
+    "options": [
+      "destination",
+      "journey",
+      "delay",
+      "passport"
+    ],
+    "answer": "destination",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "destination — место назначения",
+    "words": [
+      "destination"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t2_01",
+    "topic_id": "b1_t2",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "You look tired. You ___ go to bed early.",
+    "options": [],
+    "answer": "should",
+    "accepted": [
+      "must"
+    ],
+    "rule_id": "g_b1_modals",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t2_02",
+    "topic_id": "b1_t2",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "I ___ to take these pills twice a day.",
+    "options": [],
+    "answer": "have",
+    "accepted": [
+      "need"
+    ],
+    "rule_id": "g_b1_modals",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t2_03",
+    "topic_id": "b1_t2",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "You ___ smoke in the hospital. It's not allowed.",
+    "options": [],
+    "answer": "mustn't",
+    "accepted": [
+      "must not"
+    ],
+    "rule_id": "g_b1_modals",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t2_04",
+    "topic_id": "b1_t2",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "She ___ to go to work tomorrow. It's Sunday.",
+    "options": [],
+    "answer": "doesn't have",
+    "accepted": [
+      "does not have",
+      "doesn't need",
+      "does not need"
+    ],
+    "rule_id": "g_b1_modals",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t2_05",
+    "topic_id": "b1_t2",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "vocabulary",
+    "prompt": "I've got a ___ throat, so it hurts when I speak.",
+    "options": [],
+    "answer": "sore",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "sore throat — боль в горле",
+    "words": [
+      "sore throat"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t2_06",
+    "topic_id": "b1_t2",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "vocabulary",
+    "prompt": "You need a ___ from the doctor to buy this medicine.",
+    "options": [],
+    "answer": "prescription",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "prescription — рецепт (врача)",
+    "words": [
+      "prescription",
+      "medicine"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t2_07",
+    "topic_id": "b1_t2",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "You ___ drink more water. It will help.",
+    "options": [
+      "should",
+      "have",
+      "must to",
+      "has to"
+    ],
+    "answer": "should",
+    "accepted": [],
+    "rule_id": "g_b1_modals",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t2_08",
+    "topic_id": "b1_t2",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "You ___ come to the appointment if you feel better. It's not necessary.",
+    "options": [
+      "don't have to",
+      "mustn't",
+      "shouldn't to",
+      "haven't to"
+    ],
+    "answer": "don't have to",
+    "accepted": [],
+    "rule_id": "g_b1_modals",
+    "explanation": "Don't have to means 'it is not necessary'; mustn't means 'it is not allowed'.",
+    "words": [
+      "appointment"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t2_09",
+    "topic_id": "b1_t2",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "He ___ wear glasses to read.",
+    "options": [
+      "has to",
+      "have to",
+      "must to",
+      "should to"
+    ],
+    "answer": "has to",
+    "accepted": [],
+    "rule_id": "g_b1_modals",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t2_10",
+    "topic_id": "b1_t2",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "My temperature is 38.5. I have a ___.",
+    "options": [
+      "fever",
+      "headache",
+      "cough",
+      "pharmacy"
+    ],
+    "answer": "fever",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "fever — жар, высокая температура",
+    "words": [
+      "fever"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t2_11",
+    "topic_id": "b1_t2",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "translate",
+    "skill": "grammar",
+    "prompt": "Вам следует больше отдыхать.",
+    "options": [],
+    "answer": "You should rest more.",
+    "accepted": [
+      "You should get more rest.",
+      "You should have more rest."
+    ],
+    "rule_id": "g_b1_modals",
+    "explanation": null,
+    "words": [
+      "rest"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t2_12",
+    "topic_id": "b1_t2",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "translate",
+    "skill": "grammar",
+    "prompt": "Мне нужно записаться к врачу.",
+    "options": [],
+    "answer": "I need to make an appointment with the doctor.",
+    "accepted": [
+      "I have to make an appointment with the doctor.",
+      "I need to make a doctor's appointment.",
+      "I have to make a doctor's appointment."
+    ],
+    "rule_id": "g_b1_modals",
+    "explanation": null,
+    "words": [
+      "appointment"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t2_13",
+    "topic_id": "b1_t2",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "translate",
+    "skill": "grammar",
+    "prompt": "У меня болит голова.",
+    "options": [],
+    "answer": "I have a headache.",
+    "accepted": [
+      "I have got a headache.",
+      "My head hurts."
+    ],
+    "rule_id": "g_b1_modals",
+    "explanation": null,
+    "words": [
+      "headache"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t2_14",
+    "topic_id": "b1_t2",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "order",
+    "skill": "grammar",
+    "prompt": "Put the words in order.",
+    "options": [
+      "a",
+      "doctor",
+      "should",
+      "You",
+      "see"
+    ],
+    "answer": "You should see a doctor.",
+    "accepted": [],
+    "rule_id": "g_b1_modals",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t2_15",
+    "topic_id": "b1_t2",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "order",
+    "skill": "grammar",
+    "prompt": "Put the words in order.",
+    "options": [
+      "this",
+      "had",
+      "you",
+      "long",
+      "cough",
+      "have",
+      "How"
+    ],
+    "answer": "How long have you had this cough?",
+    "accepted": [],
+    "rule_id": "g_b1_modals",
+    "explanation": null,
+    "words": [
+      "cough"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t2_01",
+    "topic_id": "b1_t2",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "You have a fever. You ___ stay at home.",
+    "options": [
+      "should",
+      "shouldn't",
+      "don't have to",
+      "mustn't"
+    ],
+    "answer": "should",
+    "accepted": [],
+    "rule_id": "g_b1_modals",
+    "explanation": null,
+    "words": [
+      "fever"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t2_02",
+    "topic_id": "b1_t2",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "Patients ___ use their phones in this room. It's against the rules.",
+    "options": [
+      "mustn't",
+      "don't have to",
+      "should",
+      "have to"
+    ],
+    "answer": "mustn't",
+    "accepted": [],
+    "rule_id": "g_b1_modals",
+    "explanation": null,
+    "words": [
+      "patient"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t2_03",
+    "topic_id": "b1_t2",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "I can't come tonight. I ___ to finish my report.",
+    "options": [],
+    "answer": "have",
+    "accepted": [
+      "need"
+    ],
+    "rule_id": "g_b1_modals",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t2_04",
+    "topic_id": "b1_t2",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "It's free. You ___ pay for it.",
+    "options": [
+      "don't have to",
+      "mustn't",
+      "shouldn't",
+      "have to"
+    ],
+    "answer": "don't have to",
+    "accepted": [],
+    "rule_id": "g_b1_modals",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t2_05",
+    "topic_id": "b1_t2",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "You ___ eat so much sugar. It's bad for your teeth.",
+    "options": [],
+    "answer": "shouldn't",
+    "accepted": [
+      "should not",
+      "mustn't",
+      "must not"
+    ],
+    "rule_id": "g_b1_modals",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t2_06",
+    "topic_id": "b1_t2",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "She ___ take the medicine before meals.",
+    "options": [
+      "has to",
+      "have to",
+      "has",
+      "must to"
+    ],
+    "answer": "has to",
+    "accepted": [],
+    "rule_id": "g_b1_modals",
+    "explanation": null,
+    "words": [
+      "medicine"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t2_07",
+    "topic_id": "b1_t2",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "Choose the correct sentence.",
+    "options": [
+      "You should to rest.",
+      "You should rest.",
+      "You should resting.",
+      "You shoulds rest."
+    ],
+    "answer": "You should rest.",
+    "accepted": [],
+    "rule_id": "g_b1_modals",
+    "explanation": null,
+    "words": [
+      "rest"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t2_08",
+    "topic_id": "b1_t2",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "___ I take this medicine with food? — Yes, you should.",
+    "options": [],
+    "answer": "Should",
+    "accepted": [],
+    "rule_id": "g_b1_modals",
+    "explanation": null,
+    "words": [
+      "medicine"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t2_09",
+    "topic_id": "b1_t2",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "A pain in your head is a ___.",
+    "options": [
+      "headache",
+      "fever",
+      "cough",
+      "symptom"
+    ],
+    "answer": "headache",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "headache — головная боль",
+    "words": [
+      "headache"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t2_10",
+    "topic_id": "b1_t2",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "You buy medicine at a ___.",
+    "options": [
+      "pharmacy",
+      "prescription",
+      "patient",
+      "symptom"
+    ],
+    "answer": "pharmacy",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "pharmacy — аптека",
+    "words": [
+      "medicine",
+      "pharmacy"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t2_11",
+    "topic_id": "b1_t2",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "A high temperature, a cough and a headache are ___ of flu.",
+    "options": [
+      "symptoms",
+      "prescriptions",
+      "appointments",
+      "patients"
+    ],
+    "answer": "symptoms",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "symptom — симптом",
+    "words": [
+      "symptom",
+      "headache",
+      "cough"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t2_12",
+    "topic_id": "b1_t2",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "vocabulary",
+    "prompt": "I'd like to make an ___ with Dr Smith for Monday.",
+    "options": [],
+    "answer": "appointment",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "appointment — запись (на приём), встреча",
+    "words": [
+      "appointment"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t2_13",
+    "topic_id": "b1_t2",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "A person who is getting treatment from a doctor is a ___.",
+    "options": [
+      "patient",
+      "pharmacy",
+      "symptom",
+      "fever"
+    ],
+    "answer": "patient",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "patient — пациент",
+    "words": [
+      "patient"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t2_14",
+    "topic_id": "b1_t2",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "He was ill for two weeks, but now he has ___.",
+    "options": [
+      "recovered",
+      "rested",
+      "coughed",
+      "prescribed"
+    ],
+    "answer": "recovered",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "recover — выздоравливать",
+    "words": [
+      "recover"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t2_15",
+    "topic_id": "b1_t2",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "vocabulary",
+    "prompt": "Take this ___ three times a day after meals.",
+    "options": [],
+    "answer": "medicine",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "medicine — лекарство",
+    "words": [
+      "medicine"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t3_01",
+    "topic_id": "b1_t3",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "I've decided. I ___ going to study abroad.",
+    "options": [],
+    "answer": "am",
+    "accepted": [],
+    "rule_id": "g_b1_future_conditional",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t3_02",
+    "topic_id": "b1_t3",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "If it ___ (rain) tomorrow, we will stay at home.",
+    "options": [],
+    "answer": "rains",
+    "accepted": [],
+    "rule_id": "g_b1_future_conditional",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t3_03",
+    "topic_id": "b1_t3",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "If you miss the deadline, you ___ (not / get) a good mark.",
+    "options": [],
+    "answer": "won't get",
+    "accepted": [
+      "will not get"
+    ],
+    "rule_id": "g_b1_future_conditional",
+    "explanation": null,
+    "words": [
+      "deadline"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t3_04",
+    "topic_id": "b1_t3",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "— The phone is ringing. — I ___ answer it!",
+    "options": [],
+    "answer": "will",
+    "accepted": [
+      "'ll"
+    ],
+    "rule_id": "g_b1_future_conditional",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t3_05",
+    "topic_id": "b1_t3",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "vocabulary",
+    "prompt": "I'm going to ___ for an internship at a big IT company.",
+    "options": [],
+    "answer": "apply",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "apply — подавать заявку",
+    "words": [
+      "apply",
+      "internship"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t3_06",
+    "topic_id": "b1_t3",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "vocabulary",
+    "prompt": "The ___ for applications is 15 March. Don't be late!",
+    "options": [],
+    "answer": "deadline",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "deadline — крайний срок, дедлайн",
+    "words": [
+      "apply",
+      "deadline"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t3_07",
+    "topic_id": "b1_t3",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "If I ___ the exam, I will be very happy.",
+    "options": [
+      "pass",
+      "will pass",
+      "passed",
+      "am passing"
+    ],
+    "answer": "pass",
+    "accepted": [],
+    "rule_id": "g_b1_future_conditional",
+    "explanation": "After 'if' in the First Conditional we use the Present Simple, not will.",
+    "words": [
+      "exam",
+      "pass"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t3_08",
+    "topic_id": "b1_t3",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "Look at those clouds! It ___ rain.",
+    "options": [
+      "is going to",
+      "will to",
+      "goes to",
+      "is going"
+    ],
+    "answer": "is going to",
+    "accepted": [],
+    "rule_id": "g_b1_future_conditional",
+    "explanation": "We can see the evidence now, so we use be going to.",
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t3_09",
+    "topic_id": "b1_t3",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "— I'm cold. — I ___ close the window.",
+    "options": [
+      "'ll",
+      "am going to",
+      "going to",
+      "will to"
+    ],
+    "answer": "'ll",
+    "accepted": [],
+    "rule_id": "g_b1_future_conditional",
+    "explanation": "A decision made at the moment of speaking takes will.",
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t3_10",
+    "topic_id": "b1_t3",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "After four years at university you get a ___.",
+    "options": [
+      "degree",
+      "deadline",
+      "subject",
+      "course"
+    ],
+    "answer": "degree",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "degree — (учёная) степень, диплом",
+    "words": [
+      "degree"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t3_11",
+    "topic_id": "b1_t3",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "translate",
+    "skill": "grammar",
+    "prompt": "Я собираюсь стать аналитиком данных.",
+    "options": [],
+    "answer": "I am going to become a data analyst.",
+    "accepted": [
+      "I am going to be a data analyst."
+    ],
+    "rule_id": "g_b1_future_conditional",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t3_12",
+    "topic_id": "b1_t3",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "translate",
+    "skill": "grammar",
+    "prompt": "Если я получу грант, я поеду учиться в Германию.",
+    "options": [],
+    "answer": "If I get a scholarship, I will go to study in Germany.",
+    "accepted": [
+      "If I get a scholarship, I will study in Germany.",
+      "If I get a scholarship, I will go to Germany to study.",
+      "If I get a grant, I will study in Germany."
+    ],
+    "rule_id": "g_b1_future_conditional",
+    "explanation": null,
+    "words": [
+      "scholarship"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t3_13",
+    "topic_id": "b1_t3",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "translate",
+    "skill": "grammar",
+    "prompt": "Я помогу тебе с домашним заданием.",
+    "options": [],
+    "answer": "I will help you with your homework.",
+    "accepted": [
+      "I will help you with the homework."
+    ],
+    "rule_id": "g_b1_future_conditional",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t3_14",
+    "topic_id": "b1_t3",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "order",
+    "skill": "grammar",
+    "prompt": "Put the words in order.",
+    "options": [
+      "university",
+      "are",
+      "after",
+      "do",
+      "going",
+      "What",
+      "to",
+      "you"
+    ],
+    "answer": "What are you going to do after university?",
+    "accepted": [],
+    "rule_id": "g_b1_future_conditional",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b1_t3_15",
+    "topic_id": "b1_t3",
+    "level": "B1",
+    "pool": "exercise",
+    "type": "order",
+    "skill": "grammar",
+    "prompt": "Put the words in order.",
+    "options": [
+      "apply",
+      "I",
+      "a",
+      "for",
+      "scholarship",
+      "am",
+      "going",
+      "to"
+    ],
+    "answer": "I am going to apply for a scholarship.",
+    "accepted": [],
+    "rule_id": "g_b1_future_conditional",
+    "explanation": null,
+    "words": [
+      "apply",
+      "scholarship"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t3_01",
+    "topic_id": "b1_t3",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "If she ___ hard, she will get a scholarship.",
+    "options": [
+      "works",
+      "will work",
+      "worked",
+      "work"
+    ],
+    "answer": "works",
+    "accepted": [],
+    "rule_id": "g_b1_future_conditional",
+    "explanation": null,
+    "words": [
+      "scholarship"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t3_02",
+    "topic_id": "b1_t3",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "We have bought the tickets. We ___ visit Prague in May.",
+    "options": [
+      "are going to",
+      "will to",
+      "go to",
+      "are go"
+    ],
+    "answer": "are going to",
+    "accepted": [],
+    "rule_id": "g_b1_future_conditional",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t3_03",
+    "topic_id": "b1_t3",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "If you don't hurry, you ___ (miss) the bus.",
+    "options": [],
+    "answer": "will miss",
+    "accepted": [],
+    "rule_id": "g_b1_future_conditional",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t3_04",
+    "topic_id": "b1_t3",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "— I forgot my pen. — Don't worry, I ___ give you mine.",
+    "options": [
+      "'ll",
+      "am going to",
+      "going",
+      "will to"
+    ],
+    "answer": "'ll",
+    "accepted": [],
+    "rule_id": "g_b1_future_conditional",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t3_05",
+    "topic_id": "b1_t3",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "What ___ you going to study next year?",
+    "options": [],
+    "answer": "are",
+    "accepted": [],
+    "rule_id": "g_b1_future_conditional",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t3_06",
+    "topic_id": "b1_t3",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "Choose the correct sentence.",
+    "options": [
+      "If I will finish early, I will call you.",
+      "If I finish early, I will call you.",
+      "If I finish early, I call you will.",
+      "If I finished early, I will call you."
+    ],
+    "answer": "If I finish early, I will call you.",
+    "accepted": [],
+    "rule_id": "g_b1_future_conditional",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t3_07",
+    "topic_id": "b1_t3",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "I think you ___ (pass) the test easily.",
+    "options": [],
+    "answer": "will pass",
+    "accepted": [],
+    "rule_id": "g_b1_future_conditional",
+    "explanation": null,
+    "words": [
+      "pass"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t3_08",
+    "topic_id": "b1_t3",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "If we leave now, we ___ on time.",
+    "options": [
+      "will arrive",
+      "arrive",
+      "arrived",
+      "are arrive"
+    ],
+    "answer": "will arrive",
+    "accepted": [],
+    "rule_id": "g_b1_future_conditional",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t3_09",
+    "topic_id": "b1_t3",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "An ___ is a short job for students to get work experience.",
+    "options": [
+      "internship",
+      "exam",
+      "degree",
+      "deadline"
+    ],
+    "answer": "internship",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "internship — стажировка",
+    "words": [
+      "internship"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t3_10",
+    "topic_id": "b1_t3",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "Money from a university or organisation to help you study is a ___.",
+    "options": [
+      "scholarship",
+      "career",
+      "course",
+      "subject"
+    ],
+    "answer": "scholarship",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "scholarship — стипендия, грант на обучение",
+    "words": [
+      "scholarship"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t3_11",
+    "topic_id": "b1_t3",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "I didn't study, so I think I will ___ the exam.",
+    "options": [
+      "fail",
+      "pass",
+      "apply",
+      "graduate"
+    ],
+    "answer": "fail",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "fail — провалить (экзамен)",
+    "words": [
+      "exam",
+      "fail"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t3_12",
+    "topic_id": "b1_t3",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "vocabulary",
+    "prompt": "She will ___ from university in June and then look for a job.",
+    "options": [],
+    "answer": "graduate",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "graduate — окончить (вуз)",
+    "words": [
+      "graduate"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t3_13",
+    "topic_id": "b1_t3",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "History, maths and biology are school ___.",
+    "options": [
+      "subjects",
+      "careers",
+      "degrees",
+      "deadlines"
+    ],
+    "answer": "subjects",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "subject — (учебный) предмет",
+    "words": [
+      "subject"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t3_14",
+    "topic_id": "b1_t3",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "He wants a long ___ in medicine.",
+    "options": [
+      "career",
+      "deadline",
+      "exam",
+      "subject"
+    ],
+    "answer": "career",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "career — карьера",
+    "words": [
+      "career"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b1_t3_15",
+    "topic_id": "b1_t3",
+    "level": "B1",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "You must send the essay before the ___: Friday at 6 p.m.",
+    "options": [
+      "deadline",
+      "degree",
+      "course",
+      "career"
+    ],
+    "answer": "deadline",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "deadline — крайний срок, дедлайн",
+    "words": [
+      "deadline"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t1_01",
+    "topic_id": "b2_t1",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "I ___ (learn) Python for two years.",
+    "options": [],
+    "answer": "have been learning",
+    "accepted": [
+      "have learned",
+      "have learnt"
+    ],
+    "rule_id": "g_b2_ppc",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t1_02",
+    "topic_id": "b2_t1",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "She has been ___ (work) at the company since 2021.",
+    "options": [],
+    "answer": "working",
+    "accepted": [],
+    "rule_id": "g_b2_ppc",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t1_03",
+    "topic_id": "b2_t1",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "How long have you ___ studying data analysis?",
+    "options": [],
+    "answer": "been",
+    "accepted": [],
+    "rule_id": "g_b2_ppc",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t1_04",
+    "topic_id": "b2_t1",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "I ___ (know) my manager for five years.",
+    "options": [],
+    "answer": "have known",
+    "accepted": [],
+    "rule_id": "g_b2_ppc",
+    "explanation": "Know is a stative verb, so we use the Present Perfect Simple, not the Continuous.",
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t1_05",
+    "topic_id": "b2_t1",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "vocabulary",
+    "prompt": "My main ___ is that I learn new tools quickly.",
+    "options": [],
+    "answer": "strength",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "strength — сильная сторона",
+    "words": [
+      "strength"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t1_06",
+    "topic_id": "b2_t1",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "vocabulary",
+    "prompt": "We are looking for a ___ with at least two years of experience.",
+    "options": [],
+    "answer": "candidate",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "candidate — кандидат",
+    "words": [
+      "experience",
+      "candidate"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t1_07",
+    "topic_id": "b2_t1",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "I'm tired because I ___ reports all morning.",
+    "options": [
+      "have been writing",
+      "wrote",
+      "have written",
+      "write"
+    ],
+    "answer": "have been writing",
+    "accepted": [],
+    "rule_id": "g_b2_ppc",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t1_08",
+    "topic_id": "b2_t1",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "Which question is the most polite in an interview?",
+    "options": [
+      "Could you tell me about the salary?",
+      "How much money?",
+      "Tell me the salary.",
+      "What money you pay?"
+    ],
+    "answer": "Could you tell me about the salary?",
+    "accepted": [],
+    "rule_id": "g_b2_ppc",
+    "explanation": null,
+    "words": [
+      "salary"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t1_09",
+    "topic_id": "b2_t1",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "They ___ for a new designer since January.",
+    "options": [
+      "have been looking",
+      "are looking",
+      "looked",
+      "look"
+    ],
+    "answer": "have been looking",
+    "accepted": [],
+    "rule_id": "g_b2_ppc",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t1_10",
+    "topic_id": "b2_t1",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "Leading a team of five people was one of my main ___ in my last job.",
+    "options": [
+      "responsibilities",
+      "weaknesses",
+      "candidates",
+      "salaries"
+    ],
+    "answer": "responsibilities",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "responsibility — обязанность, ответственность",
+    "words": [
+      "responsibility",
+      "team"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t1_11",
+    "topic_id": "b2_t1",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "translate",
+    "skill": "grammar",
+    "prompt": "Я работаю аналитиком уже три года.",
+    "options": [],
+    "answer": "I have been working as an analyst for three years.",
+    "accepted": [
+      "I have worked as an analyst for three years."
+    ],
+    "rule_id": "g_b2_ppc",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t1_12",
+    "topic_id": "b2_t1",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "translate",
+    "skill": "grammar",
+    "prompt": "Не могли бы вы рассказать о своём опыте?",
+    "options": [],
+    "answer": "Could you tell me about your experience?",
+    "accepted": [
+      "Could you tell us about your experience?",
+      "Could you talk about your experience?"
+    ],
+    "rule_id": "g_b2_ppc",
+    "explanation": null,
+    "words": [
+      "experience"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t1_13",
+    "topic_id": "b2_t1",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "translate",
+    "skill": "grammar",
+    "prompt": "Какие у вас сильные стороны?",
+    "options": [],
+    "answer": "What are your strengths?",
+    "accepted": [],
+    "rule_id": "g_b2_ppc",
+    "explanation": null,
+    "words": [
+      "strength"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t1_14",
+    "topic_id": "b2_t1",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "order",
+    "skill": "grammar",
+    "prompt": "Put the words in order.",
+    "options": [
+      "long",
+      "here",
+      "have",
+      "working",
+      "How",
+      "you",
+      "been"
+    ],
+    "answer": "How long have you been working here?",
+    "accepted": [],
+    "rule_id": "g_b2_ppc",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t1_15",
+    "topic_id": "b2_t1",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "order",
+    "skill": "grammar",
+    "prompt": "Put the words in order.",
+    "options": [
+      "about",
+      "me",
+      "tell",
+      "job",
+      "Could",
+      "your",
+      "previous",
+      "you"
+    ],
+    "answer": "Could you tell me about your previous job?",
+    "accepted": [],
+    "rule_id": "g_b2_ppc",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t1_01",
+    "topic_id": "b2_t1",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "She ___ English since she was six.",
+    "options": [
+      "has been studying",
+      "is studying",
+      "studies",
+      "studied"
+    ],
+    "answer": "has been studying",
+    "accepted": [],
+    "rule_id": "g_b2_ppc",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t1_02",
+    "topic_id": "b2_t1",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "I ___ him since university. He's a good friend.",
+    "options": [
+      "have known",
+      "have been knowing",
+      "know",
+      "am knowing"
+    ],
+    "answer": "have known",
+    "accepted": [],
+    "rule_id": "g_b2_ppc",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t1_03",
+    "topic_id": "b2_t1",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "How long ___ you been waiting for the interview?",
+    "options": [],
+    "answer": "have",
+    "accepted": [],
+    "rule_id": "g_b2_ppc",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t1_04",
+    "topic_id": "b2_t1",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "We have ___ (develop) this app for six months, and it's almost ready.",
+    "options": [],
+    "answer": "been developing",
+    "accepted": [],
+    "rule_id": "g_b2_ppc",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t1_05",
+    "topic_id": "b2_t1",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "Your eyes are red. ___ you been working at the computer all day?",
+    "options": [
+      "Have",
+      "Did",
+      "Are",
+      "Do"
+    ],
+    "answer": "Have",
+    "accepted": [],
+    "rule_id": "g_b2_ppc",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t1_06",
+    "topic_id": "b2_t1",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "Choose the more formal question.",
+    "options": [
+      "Would you mind telling me why you left your last job?",
+      "Why did you leave your last job?",
+      "Why you left?",
+      "So, why leave?"
+    ],
+    "answer": "Would you mind telling me why you left your last job?",
+    "accepted": [],
+    "rule_id": "g_b2_ppc",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t1_07",
+    "topic_id": "b2_t1",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "He ___ for this company for ten years and he still loves it.",
+    "options": [
+      "has been working",
+      "worked",
+      "is working",
+      "works"
+    ],
+    "answer": "has been working",
+    "accepted": [],
+    "rule_id": "g_b2_ppc",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t1_08",
+    "topic_id": "b2_t1",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "I'm sorry I'm late. ___ you been waiting long?",
+    "options": [],
+    "answer": "Have",
+    "accepted": [],
+    "rule_id": "g_b2_ppc",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t1_09",
+    "topic_id": "b2_t1",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "The money you get for your work every month is your ___.",
+    "options": [
+      "salary",
+      "position",
+      "skill",
+      "team"
+    ],
+    "answer": "salary",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "salary — зарплата, оклад",
+    "words": [
+      "salary"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t1_10",
+    "topic_id": "b2_t1",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "Knowing Excel and SQL are useful ___ for an analyst.",
+    "options": [
+      "skills",
+      "salaries",
+      "employers",
+      "candidates"
+    ],
+    "answer": "skills",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "skill — навык",
+    "words": [
+      "skill"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t1_11",
+    "topic_id": "b2_t1",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "A company or person that pays you to work is your ___.",
+    "options": [
+      "employer",
+      "candidate",
+      "team",
+      "position"
+    ],
+    "answer": "employer",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "employer — работодатель",
+    "words": [
+      "employer"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t1_12",
+    "topic_id": "b2_t1",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "vocabulary",
+    "prompt": "Winning first place in a hackathon was my biggest ___.",
+    "options": [],
+    "answer": "achievement",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "achievement — достижение",
+    "words": [
+      "achievement"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t1_13",
+    "topic_id": "b2_t1",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "I've applied for the ___ of marketing manager.",
+    "options": [
+      "position",
+      "salary",
+      "weakness",
+      "strength"
+    ],
+    "answer": "position",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "position — должность",
+    "words": [
+      "position"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t1_14",
+    "topic_id": "b2_t1",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "I've got three years of ___ in customer service.",
+    "options": [
+      "experience",
+      "achievement",
+      "employer",
+      "team"
+    ],
+    "answer": "experience",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "experience — опыт",
+    "words": [
+      "experience"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t1_15",
+    "topic_id": "b2_t1",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "A degree and certificates are your ___.",
+    "options": [
+      "qualifications",
+      "responsibilities",
+      "salaries",
+      "weaknesses"
+    ],
+    "answer": "qualifications",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "qualification — квалификация; диплом, сертификат",
+    "words": [
+      "qualification"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t2_01",
+    "topic_id": "b2_t2",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "Millions of photos ___ uploaded to social media every day.",
+    "options": [],
+    "answer": "are",
+    "accepted": [],
+    "rule_id": "g_b2_passive",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t2_02",
+    "topic_id": "b2_t2",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "The first iPhone ___ (release) in 2007.",
+    "options": [],
+    "answer": "was released",
+    "accepted": [],
+    "rule_id": "g_b2_passive",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t2_03",
+    "topic_id": "b2_t2",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "Your password has ___ (change) successfully.",
+    "options": [],
+    "answer": "been changed",
+    "accepted": [],
+    "rule_id": "g_b2_passive",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t2_04",
+    "topic_id": "b2_t2",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "This video was made ___ a student from Kazan.",
+    "options": [],
+    "answer": "by",
+    "accepted": [],
+    "rule_id": "g_b2_passive",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t2_05",
+    "topic_id": "b2_t2",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "vocabulary",
+    "prompt": "Teenagers spend too much screen ___ on their phones.",
+    "options": [],
+    "answer": "time",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "screen time — время у экрана",
+    "words": [
+      "screen time"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t2_06",
+    "topic_id": "b2_t2",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "vocabulary",
+    "prompt": "Don't share your password. Think about your ___!",
+    "options": [],
+    "answer": "privacy",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "privacy — конфиденциальность, частная жизнь",
+    "words": [
+      "privacy"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t2_07",
+    "topic_id": "b2_t2",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "The new update ___ by 50,000 users yesterday.",
+    "options": [
+      "was downloaded",
+      "downloaded",
+      "has downloaded",
+      "is downloading"
+    ],
+    "answer": "was downloaded",
+    "accepted": [],
+    "rule_id": "g_b2_passive",
+    "explanation": null,
+    "words": [
+      "download"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t2_08",
+    "topic_id": "b2_t2",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "English ___ all over the world.",
+    "options": [
+      "is spoken",
+      "speaks",
+      "is speaking",
+      "has spoken"
+    ],
+    "answer": "is spoken",
+    "accepted": [],
+    "rule_id": "g_b2_passive",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t2_09",
+    "topic_id": "b2_t2",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "Our personal data ___ by many apps.",
+    "options": [
+      "is collected",
+      "collects",
+      "is collecting",
+      "collected"
+    ],
+    "answer": "is collected",
+    "accepted": [],
+    "rule_id": "g_b2_passive",
+    "explanation": null,
+    "words": [
+      "data"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t2_10",
+    "topic_id": "b2_t2",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "A set of rules that a computer follows to make decisions is an ___.",
+    "options": [
+      "algorithm",
+      "device",
+      "follower",
+      "account"
+    ],
+    "answer": "algorithm",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "algorithm — алгоритм",
+    "words": [
+      "algorithm"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t2_11",
+    "topic_id": "b2_t2",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "translate",
+    "skill": "grammar",
+    "prompt": "Мой аккаунт был заблокирован.",
+    "options": [],
+    "answer": "My account was blocked.",
+    "accepted": [
+      "My account has been blocked."
+    ],
+    "rule_id": "g_b2_passive",
+    "explanation": null,
+    "words": [
+      "account"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t2_12",
+    "topic_id": "b2_t2",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "translate",
+    "skill": "grammar",
+    "prompt": "Эта статья была написана искусственным интеллектом.",
+    "options": [],
+    "answer": "This article was written by artificial intelligence.",
+    "accepted": [
+      "This article was written by AI.",
+      "This article was written by an AI."
+    ],
+    "rule_id": "g_b2_passive",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t2_13",
+    "topic_id": "b2_t2",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "translate",
+    "skill": "grammar",
+    "prompt": "Фейковые новости распространяются через соцсети.",
+    "options": [],
+    "answer": "Fake news is spread through social media.",
+    "accepted": [
+      "Fake news spreads through social media.",
+      "Fake news is spread on social media.",
+      "Fake news spreads on social media."
+    ],
+    "rule_id": "g_b2_passive",
+    "explanation": null,
+    "words": [
+      "fake news"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t2_14",
+    "topic_id": "b2_t2",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "order",
+    "skill": "grammar",
+    "prompt": "Put the words in order.",
+    "options": [
+      "website",
+      "created",
+      "students",
+      "two",
+      "The",
+      "was",
+      "by"
+    ],
+    "answer": "The website was created by two students.",
+    "accepted": [],
+    "rule_id": "g_b2_passive",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t2_15",
+    "topic_id": "b2_t2",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "order",
+    "skill": "grammar",
+    "prompt": "Put the words in order.",
+    "options": [
+      "is",
+      "data",
+      "our",
+      "stored",
+      "servers",
+      "on",
+      "Your"
+    ],
+    "answer": "Your data is stored on our servers.",
+    "accepted": [],
+    "rule_id": "g_b2_passive",
+    "explanation": null,
+    "words": [
+      "data"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t2_01",
+    "topic_id": "b2_t2",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "This bridge ___ in 1890.",
+    "options": [
+      "was built",
+      "built",
+      "has built",
+      "is building"
+    ],
+    "answer": "was built",
+    "accepted": [],
+    "rule_id": "g_b2_passive",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t2_02",
+    "topic_id": "b2_t2",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "Thousands of emails ___ every second.",
+    "options": [
+      "are sent",
+      "send",
+      "are sending",
+      "sent"
+    ],
+    "answer": "are sent",
+    "accepted": [],
+    "rule_id": "g_b2_passive",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t2_03",
+    "topic_id": "b2_t2",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "The results will ___ (publish) next week.",
+    "options": [],
+    "answer": "be published",
+    "accepted": [],
+    "rule_id": "g_b2_passive",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t2_04",
+    "topic_id": "b2_t2",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "Three new apps have ___ (develop) by our team this year.",
+    "options": [],
+    "answer": "been developed",
+    "accepted": [],
+    "rule_id": "g_b2_passive",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t2_05",
+    "topic_id": "b2_t2",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "The post ___ more than a million times.",
+    "options": [
+      "has been shared",
+      "has shared",
+      "shared",
+      "is sharing"
+    ],
+    "answer": "has been shared",
+    "accepted": [],
+    "rule_id": "g_b2_passive",
+    "explanation": null,
+    "words": [
+      "post"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t2_06",
+    "topic_id": "b2_t2",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "Choose the correct passive sentence.",
+    "options": [
+      "The message was deleted by the moderator.",
+      "The message deleted by the moderator.",
+      "The message was delete by the moderator.",
+      "The message is deleting by the moderator."
+    ],
+    "answer": "The message was deleted by the moderator.",
+    "accepted": [],
+    "rule_id": "g_b2_passive",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t2_07",
+    "topic_id": "b2_t2",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "Cookies ___ used to remember your settings.",
+    "options": [],
+    "answer": "are",
+    "accepted": [],
+    "rule_id": "g_b2_passive",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t2_08",
+    "topic_id": "b2_t2",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "When ___ the first email sent?",
+    "options": [
+      "was",
+      "did",
+      "is",
+      "has"
+    ],
+    "answer": "was",
+    "accepted": [],
+    "rule_id": "g_b2_passive",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t2_09",
+    "topic_id": "b2_t2",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "A phone, a tablet and a laptop are all ___.",
+    "options": [
+      "devices",
+      "algorithms",
+      "followers",
+      "accounts"
+    ],
+    "answer": "devices",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "device — устройство",
+    "words": [
+      "device"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t2_10",
+    "topic_id": "b2_t2",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "People who subscribe to your page are your ___.",
+    "options": [
+      "followers",
+      "devices",
+      "posts",
+      "accounts"
+    ],
+    "answer": "followers",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "follower — подписчик",
+    "words": [
+      "follower"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t2_11",
+    "topic_id": "b2_t2",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "Information that is not true but looks like real news is ___.",
+    "options": [
+      "fake news",
+      "privacy",
+      "data",
+      "screen time"
+    ],
+    "answer": "fake news",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "fake news — фейковые новости",
+    "words": [
+      "fake news"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t2_12",
+    "topic_id": "b2_t2",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "vocabulary",
+    "prompt": "He can't stop checking his phone. It's a real ___.",
+    "options": [],
+    "answer": "addiction",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "addiction — зависимость",
+    "words": [
+      "addiction"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t2_13",
+    "topic_id": "b2_t2",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "Bloggers can ___ what young people buy.",
+    "options": [
+      "influence",
+      "download",
+      "post",
+      "privacy"
+    ],
+    "answer": "influence",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "influence — влияние; влиять",
+    "words": [
+      "influence"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t2_14",
+    "topic_id": "b2_t2",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "vocabulary",
+    "prompt": "You need to create an ___ to use this website.",
+    "options": [],
+    "answer": "account",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "account — аккаунт, учётная запись",
+    "words": [
+      "account"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t2_15",
+    "topic_id": "b2_t2",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "The app collects ___ about your location.",
+    "options": [
+      "data",
+      "followers",
+      "devices",
+      "influence"
+    ],
+    "answer": "data",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "data — данные",
+    "words": [
+      "data"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t3_01",
+    "topic_id": "b2_t3",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "If I ___ (be) the mayor, I would ban cars in the centre.",
+    "options": [],
+    "answer": "were",
+    "accepted": [
+      "was"
+    ],
+    "rule_id": "g_b2_second_conditional",
+    "explanation": null,
+    "words": [
+      "mayor"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t3_02",
+    "topic_id": "b2_t3",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "If people recycled more, there ___ (be) less waste.",
+    "options": [],
+    "answer": "would be",
+    "accepted": [],
+    "rule_id": "g_b2_second_conditional",
+    "explanation": null,
+    "words": [
+      "waste"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t3_03",
+    "topic_id": "b2_t3",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "I wish I ___ (live) closer to the park.",
+    "options": [],
+    "answer": "lived",
+    "accepted": [],
+    "rule_id": "g_b2_second_conditional",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t3_04",
+    "topic_id": "b2_t3",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "What ___ you do if you had a million dollars?",
+    "options": [],
+    "answer": "would",
+    "accepted": [],
+    "rule_id": "g_b2_second_conditional",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t3_05",
+    "topic_id": "b2_t3",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "vocabulary",
+    "prompt": "Too many cars cause air ___.",
+    "options": [],
+    "answer": "pollution",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "pollution — загрязнение",
+    "words": [
+      "pollution"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t3_06",
+    "topic_id": "b2_t3",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "gap",
+    "skill": "vocabulary",
+    "prompt": "Let's take public ___ instead of a taxi.",
+    "options": [],
+    "answer": "transport",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "public transport — общественный транспорт",
+    "words": [
+      "public transport"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t3_07",
+    "topic_id": "b2_t3",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "If there ___ more bike lanes, more people would cycle.",
+    "options": [
+      "were",
+      "are",
+      "will be",
+      "would be"
+    ],
+    "answer": "were",
+    "accepted": [],
+    "rule_id": "g_b2_second_conditional",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t3_08",
+    "topic_id": "b2_t3",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "I wish the city ___ so noisy.",
+    "options": [
+      "weren't",
+      "isn't",
+      "won't be",
+      "wouldn't"
+    ],
+    "answer": "weren't",
+    "accepted": [],
+    "rule_id": "g_b2_second_conditional",
+    "explanation": "Wish + Past Simple is used for a present situation that we want to be different.",
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t3_09",
+    "topic_id": "b2_t3",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "If we planted more trees, the air ___ cleaner.",
+    "options": [
+      "would be",
+      "will be",
+      "is",
+      "were"
+    ],
+    "answer": "would be",
+    "accepted": [],
+    "rule_id": "g_b2_second_conditional",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t3_10",
+    "topic_id": "b2_t3",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "Using less energy and producing less waste is a ___ way of life.",
+    "options": [
+      "sustainable",
+      "traffic",
+      "resident",
+      "policy"
+    ],
+    "answer": "sustainable",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "sustainable — экологичный, устойчивый",
+    "words": [
+      "sustainable",
+      "waste"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t3_11",
+    "topic_id": "b2_t3",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "translate",
+    "skill": "grammar",
+    "prompt": "Если бы я был мэром, я бы построил больше парков.",
+    "options": [],
+    "answer": "If I were the mayor, I would build more parks.",
+    "accepted": [
+      "If I was the mayor, I would build more parks.",
+      "If I were mayor, I would build more parks.",
+      "If I was mayor, I would build more parks."
+    ],
+    "rule_id": "g_b2_second_conditional",
+    "explanation": null,
+    "words": [
+      "mayor"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t3_12",
+    "topic_id": "b2_t3",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "translate",
+    "skill": "grammar",
+    "prompt": "Жаль, что в нашем городе так много машин.",
+    "options": [],
+    "answer": "I wish there weren't so many cars in our city.",
+    "accepted": [
+      "I wish there were not so many cars in our city.",
+      "I wish there were fewer cars in our city.",
+      "I wish our city didn't have so many cars."
+    ],
+    "rule_id": "g_b2_second_conditional",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t3_13",
+    "topic_id": "b2_t3",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "translate",
+    "skill": "grammar",
+    "prompt": "Переработка отходов помогает окружающей среде.",
+    "options": [],
+    "answer": "Recycling helps the environment.",
+    "accepted": [
+      "Waste recycling helps the environment."
+    ],
+    "rule_id": "g_b2_second_conditional",
+    "explanation": null,
+    "words": [
+      "recycling",
+      "environment"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t3_14",
+    "topic_id": "b2_t3",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "order",
+    "skill": "grammar",
+    "prompt": "Put the words in order.",
+    "options": [
+      "change",
+      "your",
+      "in",
+      "would",
+      "What",
+      "city",
+      "you"
+    ],
+    "answer": "What would you change in your city?",
+    "accepted": [],
+    "rule_id": "g_b2_second_conditional",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "ex_b2_t3_15",
+    "topic_id": "b2_t3",
+    "level": "B2",
+    "pool": "exercise",
+    "type": "order",
+    "skill": "grammar",
+    "prompt": "Put the words in order.",
+    "options": [
+      "bike",
+      "a",
+      "I",
+      "wish",
+      "I",
+      "had"
+    ],
+    "answer": "I wish I had a bike.",
+    "accepted": [],
+    "rule_id": "g_b2_second_conditional",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t3_01",
+    "topic_id": "b2_t3",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "If I ___ more time, I would volunteer in the park.",
+    "options": [
+      "had",
+      "have",
+      "will have",
+      "would have"
+    ],
+    "answer": "had",
+    "accepted": [],
+    "rule_id": "g_b2_second_conditional",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t3_02",
+    "topic_id": "b2_t3",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "If the city ___ the parks, the residents would be happier.",
+    "options": [
+      "improved",
+      "improves",
+      "would improve",
+      "will improve"
+    ],
+    "answer": "improved",
+    "accepted": [],
+    "rule_id": "g_b2_second_conditional",
+    "explanation": null,
+    "words": [
+      "resident"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t3_03",
+    "topic_id": "b2_t3",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "If there were less traffic, we ___ (get) to work faster.",
+    "options": [],
+    "answer": "would get",
+    "accepted": [],
+    "rule_id": "g_b2_second_conditional",
+    "explanation": null,
+    "words": [
+      "traffic"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t3_04",
+    "topic_id": "b2_t3",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "I wish my flat ___ (be) bigger.",
+    "options": [],
+    "answer": "were",
+    "accepted": [
+      "was"
+    ],
+    "rule_id": "g_b2_second_conditional",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t3_05",
+    "topic_id": "b2_t3",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "Choose the correct sentence.",
+    "options": [
+      "If I would be rich, I would buy an electric car.",
+      "If I were rich, I would buy an electric car.",
+      "If I am rich, I would buy an electric car.",
+      "If I were rich, I will buy an electric car."
+    ],
+    "answer": "If I were rich, I would buy an electric car.",
+    "accepted": [],
+    "rule_id": "g_b2_second_conditional",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t3_06",
+    "topic_id": "b2_t3",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "She wishes she ___ in the countryside.",
+    "options": [
+      "lived",
+      "lives",
+      "will live",
+      "would live"
+    ],
+    "answer": "lived",
+    "accepted": [],
+    "rule_id": "g_b2_second_conditional",
+    "explanation": null,
+    "words": [],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t3_07",
+    "topic_id": "b2_t3",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "grammar",
+    "prompt": "What would you do if you ___ (be) the mayor?",
+    "options": [],
+    "answer": "were",
+    "accepted": [
+      "was"
+    ],
+    "rule_id": "g_b2_second_conditional",
+    "explanation": null,
+    "words": [
+      "mayor"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t3_08",
+    "topic_id": "b2_t3",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "grammar",
+    "prompt": "If people ___ cars less, there would be fewer emissions.",
+    "options": [
+      "used",
+      "use",
+      "will use",
+      "would use"
+    ],
+    "answer": "used",
+    "accepted": [],
+    "rule_id": "g_b2_second_conditional",
+    "explanation": null,
+    "words": [
+      "emissions"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t3_09",
+    "topic_id": "b2_t3",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "Collecting old paper and bottles so that they can be used again is ___.",
+    "options": [
+      "recycling",
+      "pollution",
+      "traffic",
+      "policy"
+    ],
+    "answer": "recycling",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "recycling — переработка отходов",
+    "words": [
+      "recycling"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t3_10",
+    "topic_id": "b2_t3",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "Buses, trams and the metro are ___.",
+    "options": [
+      "public transport",
+      "green spaces",
+      "emissions",
+      "residents"
+    ],
+    "answer": "public transport",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "public transport — общественный транспорт",
+    "words": [
+      "public transport"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t3_11",
+    "topic_id": "b2_t3",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "People who live in a place are its ___.",
+    "options": [
+      "residents",
+      "mayors",
+      "policies",
+      "emissions"
+    ],
+    "answer": "residents",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "resident — житель",
+    "words": [
+      "resident"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t3_12",
+    "topic_id": "b2_t3",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "gap",
+    "skill": "vocabulary",
+    "prompt": "The head of a city is the ___.",
+    "options": [],
+    "answer": "mayor",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "mayor — мэр",
+    "words": [
+      "mayor"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t3_13",
+    "topic_id": "b2_t3",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "Gases from cars and factories are called ___.",
+    "options": [
+      "emissions",
+      "waste",
+      "recycling",
+      "traffic"
+    ],
+    "answer": "emissions",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "emissions — выбросы",
+    "words": [
+      "emissions"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t3_14",
+    "topic_id": "b2_t3",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "Rubbish and things that people throw away are ___.",
+    "options": [
+      "waste",
+      "traffic",
+      "policy",
+      "environment"
+    ],
+    "answer": "waste",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "waste — отходы",
+    "words": [
+      "waste"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  },
+  {
+    "exercise_id": "tq_b2_t3_15",
+    "topic_id": "b2_t3",
+    "level": "B2",
+    "pool": "topic_test",
+    "type": "choice",
+    "skill": "vocabulary",
+    "prompt": "The government has a new ___ to reduce plastic.",
+    "options": [
+      "policy",
+      "resident",
+      "mayor",
+      "traffic"
+    ],
+    "answer": "policy",
+    "accepted": [],
+    "rule_id": null,
+    "explanation": "policy — политика (курс мер)",
+    "words": [
+      "policy"
+    ],
+    "source": "team (draft)",
+    "human_reviewed": false
+  }
+]

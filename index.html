@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f6f2">
+    <meta name="description" content="Lingua — английский по шагам">
+    <title>Lingua — английский по шагам</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="flows.js" defer></script>
+    <script src="learning.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="mobile-backdrop" id="mobileBackdrop"></div>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <a class="brand" href="#topics" aria-label="Lingua — к темам"><span class="brand-mark">L</span><span class="brand-name">lingua<span>.</span></span></a>
+        <div class="sidebar-label">МОЁ ОБУЧЕНИЕ</div>
+        <nav class="main-nav" aria-label="Основная навигация">
+          <a href="#topics" class="nav-link" data-nav="topics"><span class="nav-icon">▦</span><span>Мои темы</span></a>
+          <a href="#practice" class="nav-link" data-nav="practice"><span class="nav-icon">✓</span><span>Упражнения</span></a>
+          <a href="#dictionary" class="nav-link" data-nav="dictionary"><span class="nav-icon">▤</span><span>Словарик</span></a>
+          <a href="#rules" class="nav-link" data-nav="rules"><span class="nav-icon">≡</span><span>Справочник</span></a>
+          <a href="#free-chat" class="nav-link" data-nav="free-chat"><span class="nav-icon">◷</span><span>Свободный разговор</span></a>
+        </nav>
+        <div class="sidebar-spacer"></div>
+        <div class="sidebar-profile-wrap" id="sidebarProfileWrap">
+          <a href="#home" class="sidebar-profile" aria-label="Перейти в личный кабинет">
+            <span class="profile-avatar">У</span><span class="profile-copy"><strong>Ученик</strong><span>Мой прогресс</span></span>
+          </a>
+        </div>
+      </aside>
+      <main class="main-area">
+        <header class="topbar">
+          <button type="button" class="mobile-menu-button" id="mobileMenuToggle" aria-label="Открыть меню">☰</button>
+          <a class="brand topbar-brand" href="#test-intro" aria-label="Lingua"><span class="brand-mark">L</span><span class="brand-name">Lingua<span>.</span></span></a>
+          <div class="breadcrumbs"><span>Моя программа</span><span class="crumb-separator">/</span><strong id="breadcrumbCurrent">Темы</strong></div>
+          <div class="topbar-right">
+            <div class="account-wrap">
+              <button type="button" class="topbar-user" aria-label="Профиль ученика" data-flow-action="toggle-account" aria-expanded="false"><span class="topbar-avatar">У</span><span id="activeLevelLabel">Ученик · A2</span><span class="topbar-chevron">⌄</span></button>
+              <div class="account-menu" id="accountMenu" hidden>
+                <a href="#home">Личный кабинет</a>
+                <a href="#new-password" data-flow-action="change-account-password">Сменить пароль</a>
+                <button type="button" data-flow-action="logout">Выйти</button>
+              </div>
+            </div>
+            <button type="button" class="test-logout" data-flow-action="logout">Выйти</button>
+          </div>
+        </header>
+        <div id="view" class="view" aria-live="polite"><div class="loading-state"><span class="loading-spinner"></span><span>Загружаем программу...</span></div></div>
+      </main>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
