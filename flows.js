@@ -67,8 +67,18 @@
   }
 
   function accountName(email) {
-    const part = String(email || currentEmail()).split('@')[0] || 'Ученик';
+    const accountEmail = String(email || currentEmail()).trim().toLowerCase();
+    const savedName = accountEmail ? String(read('lingua-display-name:' + accountEmail, '') || '').trim() : '';
+    if (savedName) return savedName;
+    const part = accountEmail.split('@')[0] || 'Ученик';
     return part.charAt(0).toUpperCase() + part.slice(1);
+  }
+
+  function saveAccountName(email, value) {
+    const accountEmail = String(email || currentEmail()).trim().toLowerCase();
+    const displayName = String(value || '').replace(/\s+/g, ' ').trim().slice(0, 32);
+    if (!accountEmail || !displayName) return false;
+    return write('lingua-display-name:' + accountEmail, displayName);
   }
 
   const questions = [
@@ -624,6 +634,7 @@
     currentEmail: currentEmail,
     currentLevel: getCurrentLevel,
     accountName: accountName,
+    saveAccountName: saveAccountName,
     savedResult: savedResult,
     accessAllowed: accessAllowed,
     renderAuth: renderAuth,

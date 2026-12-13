@@ -12,6 +12,7 @@
   let verbPrepositions = [];
   let app = null;
   let rulesQuery = '';
+  let profileNameEditing = false;
 
   function email() { return window.LinguaFlows ? window.LinguaFlows.currentEmail() : ''; }
   function key(name) { return 'lingua-' + name + ':' + (email() || 'guest'); }
@@ -81,6 +82,32 @@
   function scenarioForTopic(id) { return app && app.getScenario ? app.getScenario(id) : null; }
   function vocabularyFor(id) { const item = topic(id); return item && Array.isArray(item.vocabulary) ? item.vocabulary : []; }
   function dictionary() { return app && app.getDictionary ? app.getDictionary() : []; }
+  function allVocabulary() {
+    const seen = {};
+    const words = [];
+    topics.forEach(function (item) {
+      (item.vocabulary || []).forEach(function (word) {
+        const key = String(word.word || '').toLowerCase();
+        if (key && !seen[key]) { seen[key] = true; words.push(word); }
+      });
+    });
+    return words.sort(function (a, b) { return String(b.word || '').length - String(a.word || '').length; });
+  }
+  function escapeRegExp(value) { return String(value).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
+  function wordAppears(text, word) {
+    return new RegExp('(^|[^A-Za-z])' + escapeRegExp(word) + '(?=$|[^A-Za-z])', 'i').test(String(text || ''));
+  }
+  function highlightFreeChatWords(text) {
+    const words = allVocabulary();
+    if (!words.length) return escape(text);
+    const expression = new RegExp('(^|[^A-Za-z])(' + words.map(function (word) { return escapeRegExp(word.word); }).join('|') + ')(?=$|[^A-Za-z])', 'gi');
+    return escape(text).replace(expression, function (full, prefix, matched) {
+      const word = words.find(function (item) { return String(item.word).toLowerCase() === matched.toLowerCase(); });
+      if (!word) return full;
+      const saved = dictionary().some(function (item) { return item.wordId === word.word_id; });
+      return prefix + '<button type="button" class="free-chat-target-word ' + (saved ? 'is-added' : '') + '" data-study-action="save-chat-vocabulary-word" data-word-id="' + escape(word.word_id) + '" ' + (saved ? 'disabled' : '') + ' title="' + (saved ? 'Уже в словарике' : 'Добавить «' + escape(matched) + '» в словарик') + '">' + matched + '</button>';
+    });
+  }
   function exerciseStates() { return read('exercise-states', {}); }
   function topicTests() { return read('topic-test-results', {}); }
   function testStates() { return read('topic-test-states', {}); }
@@ -159,7 +186,11 @@
     const name = email() && window.LinguaFlows ? window.LinguaFlows.accountName(email()) : 'ученик';
     return [
       '<div class="home-layout"><main class="home-primary">',
-      '<section class="home-welcome"><p class="page-kicker">ЛИЧНЫЙ КАБИНЕТ</p><h1>Привет, ' + escape(name) + '!</h1><p>Вот где ты остановился. Выбери следующий шаг.</p></section>',
+      '<section class="home-welcome"><p class="page-kicker">ЛИЧНЫЙ КАБИНЕТ</p>',
+      profileNameEditing
+        ? '<form class="profile-name-editor" id="profileNameForm"><label for="profileDisplayName">Имя в личном кабинете</label><input id="profileDisplayName" name="displayName" type="text" maxlength="32" value="' + escape(name) + '" required autocomplete="nickname"><div class="profile-name-actions"><button class="primary-button" type="submit">Сохранить</button><button class="secondary-button" type="button" data-study-action="cancel-profile-name">Отмена</button></div><p class="profile-name-message" aria-live="polite"></p></form>'
+        : '<div class="home-welcome-title"><h1>Привет, ' + escape(name) + '!</h1><button class="text-button profile-name-edit" type="button" data-study-action="edit-profile-name">Изменить имя</button></div>',
+      '<p>Вот где ты остановился. Выбери следующий шаг.</p></section>',
       '<div class="home-metrics"><article><span>Твой уровень</span><strong>' + escape(level) + '</strong><small>' + escape(levelDescription(level)) + '</small></article><article><span>Темы уровня</span><strong>' + completed.length + ' <i>/ ' + levelTopics.length + '</i></strong><small>Пройдено</small></article><article><span>Слова в словарике</span><strong>' + dictionary().length + '</strong><small>Собрано из обучения</small></article></div>',
       next ? '<section class="home-continue"><div><span class="home-label">СЛЕДУЮЩАЯ ТЕМА · ' + escape(next.level) + '</span><h2>' + escape(next.title) + '</h2><p>' + escape(next.intro) + '</p></div><a class="primary-button" href="#topic/' + escape(next.topic_id) + '">Открыть тему <span>→</span></a></section>' : '',
       '<section class="home-topic-panel"><div class="study-section-heading"><div><span class="home-label">ТВОЙ ПУТЬ</span><h2>Темы уровня ' + escape(level) + '</h2></div><a class="text-button" href="#topics">Все темы →</a></div><div class="home-topic-list">' + (rows || '<p class="study-empty">Темы этого уровня появятся здесь.</p>') + '</div></section>',
@@ -209,7 +240,7 @@
   }
   function renderPracticeHome() {
     const currentIndex = levelOrder.indexOf(currentLevel());
-    return [pageHeading('ПРАКТИКА', 'Упражнения по темам', 'Выполни задания или закончи разговор, чтобы открыть тест по теме.'),
+    return [pageHeading('ПРАКТИКА', 'Практика по темам', 'Выполни задания или закончи разговор, чтобы открыть тест по теме.'),
       '<div class="study-topic-grid">', topics.slice().sort(function (a, b) { return levelOrder.indexOf(a.level) - levelOrder.indexOf(b.level) || a.order - b.order; }).map(function (item) {
         const status = topicStatus(item.topic_id);
         const locked = levelOrder.indexOf(item.level) > currentIndex;
@@ -229,10 +260,10 @@
       '<a class="back-link" href="#topic/' + escape(topicId) + '"><span>←</span> К теме</a>',
       pageHeading(item.level + ' / ' + item.title.toUpperCase(), 'Как будем практиковаться?', 'Можно вернуться к теории в любой момент.'),
       '<div class="practice-choice-grid">',
-      '<article class="practice-choice-card"><button type="button" class="practice-choice-select" data-study-action="choose-practice" data-kind="exercise" data-topic="' + escape(topicId) + '">' + (state && state.started && !state.completed ? 'Продолжить' : 'Выбрать') + '</button><h2>Упражнения</h2><strong>12 заданий</strong><p>Пропуски, выбор ответа, перевод и сборка фразы.</p><span class="practice-choice-status">' + (status.exercise ? 'Практика пройдена' : 'Без ограничения по времени') + '</span></article>',
+      '<article class="practice-choice-card"><button type="button" class="practice-choice-select" data-study-action="choose-practice" data-kind="exercise" data-topic="' + escape(topicId) + '">' + (state && state.started && !state.completed ? 'Продолжить' : 'Выбрать') + '</button><h2>Практика</h2><strong>12 заданий</strong><p>Пропуски, выбор ответа, перевод и сборка фразы.</p><span class="practice-choice-status">' + (status.exercise ? 'Практика пройдена' : 'Без ограничения по времени') + '</span></article>',
       '<article class="practice-choice-card"><button type="button" class="practice-choice-select" data-study-action="choose-practice" data-kind="chat" data-topic="' + escape(topicId) + '">Выбрать</button><h2>Разговор по сценарию</h2><strong>' + escape(item.level) + ' · ' + escape(item.title) + '</strong><p>' + escape(scenario ? scenario.goal : 'Потренируйся говорить на тему урока.') + '</p><span class="practice-choice-status">' + (status.chat ? 'Разговор завершён' : 'Сценарий по теме') + '</span></article>',
       '</div>',
-      '<section class="practice-gate-card"><h2>Когда откроется тест темы</h2><div class="practice-gate-columns"><p><strong>Упражнения</strong><br>Выполни не менее 80% набора. Прогресс сохраняется.</p><p><strong>Разговор</strong><br>Заверши сценарий после нескольких своих реплик.</p></div>',
+      '<section class="practice-gate-card"><h2>Когда откроется тест темы</h2><div class="practice-gate-columns"><p><strong>Практика</strong><br>Выполни не менее 80% набора. Прогресс сохраняется.</p><p><strong>Разговор</strong><br>Заверши сценарий после нескольких своих реплик.</p></div>',
       status.done ? '<a class="primary-button" href="#topic-test/' + escape(topicId) + '">Перейти к тесту темы</a>' : '<span class="practice-unlocked-note">Тест откроется после любого одного вида практики.</span>',
       '</section>'
     ].join('');
@@ -304,24 +335,29 @@
     const count = state.ids.length;
     const index = state.index;
     const answered = Object.keys(state.answers || {}).length;
-    const related = (question.words || []).map(function (word) {
+    const needsCorrectWrittenAnswer = question.type === 'gap' || question.type === 'translate';
+    const canAddRelatedWords = !needsCorrectWrittenAnswer || !!(state.checked && state.checked.correct);
+    const related = canAddRelatedWords ? (question.words || []).map(function (word) {
       const vocab = vocabularyFor(topicId).find(function (entry) { return entry.word.toLowerCase() === String(word).toLowerCase(); });
-      return vocab ? '<button type="button" class="exercise-vocab-chip" data-study-action="save-exercise-word" data-word-id="' + escape(vocab.word_id) + '">+ ' + escape(vocab.word) + '</button>' : '';
-    }).join('');
+      if (!vocab) return '';
+      const saved = dictionary().some(function (entry) { return entry.wordId === vocab.word_id; });
+      return '<button type="button" class="exercise-vocab-chip ' + (saved ? 'is-added' : '') + '" data-study-action="save-exercise-word" data-word-id="' + escape(vocab.word_id) + '" ' + (saved ? 'disabled' : '') + ' title="' + (saved ? 'Уже в словарике' : 'Добавить в словарик') + '">' + (saved ? '✓ ' : '+ ') + escape(vocab.word) + '</button>';
+    }).join('') : '';
     const rule = findRule(question.rule_id);
     const feedback = state.checked ? '<div class="exercise-feedback ' + (state.checked.correct ? 'is-correct' : 'is-incorrect') + '"><strong>' + (state.checked.correct ? 'Верно!' : 'Пока неверно') + '</strong><p>' + (state.checked.correct ? 'Ответ сохранён.' : 'Правильный ответ: <b>' + escape(question.answer) + '</b>') + '</p>' + (rule ? renderRuleLink(question.rule_id, 'Посмотреть правило') : '') + '</div>' : '';
     return [
       '<a class="back-link" href="#practice/' + escape(topicId) + '"><span>←</span> К выбору практики</a>',
-      pageHeading(item.level + ' / ' + item.title.toUpperCase(), 'Упражнения', 'Один вопрос за раз. Проходи задания в удобном темпе.'),
-      '<div class="exercise-layout"><main class="exercise-main"><section class="exercise-card">',
+      pageHeading(item.level + ' / ' + item.title.toUpperCase(), 'Практика', 'Один вопрос за раз. Проходи задания в удобном темпе.'),
+      '<div class="exercise-layout"><aside class="exercise-help">',
+      related ? '<section class="exercise-word-panel"><p class="context-label">СЛОВА ИЗ ЗАДАНИЯ</p><div class="exercise-word-row">' + related + '</div></section>' : '',
+      '<section class="exercise-hint"><h2>Нужна подсказка?</h2>' + (rule ? renderRuleLink(question.rule_id, rule.title) : '') + '<a href="#topic/' + escape(topicId) + '">Теория: ' + escape(item.title) + '</a><p>Сначала ответь сам. После проверки можно открыть правило.</p></section></aside><main class="exercise-main"><section class="exercise-card">',
       '<div class="exercise-progress-head"><span>Выполнено ' + answered + ' / ' + count + '</span><span>Задание ' + (index + 1) + ' / ' + count + '</span></div><div class="exercise-progress-track"><span style="width:' + Math.round(index / count * 100) + '%"></span></div>',
       '<span class="exercise-skill-tag">' + escape(question.skill === 'grammar' ? 'Грамматика' : 'Лексика') + ' · ' + escape(question.type === 'gap' ? 'Пропуск' : question.type === 'choice' ? 'Выбор ответа' : question.type === 'translate' ? 'Перевод' : 'Сборка фразы') + '</span>',
       '<h2>' + escape(question.type === 'gap' ? 'Заполни пропуск' : question.type === 'choice' ? 'Выбери правильный ответ' : question.type === 'translate' ? 'Переведи на английский' : 'Собери предложение') + '</h2>',
       '<p class="exercise-prompt">' + escape(question.prompt) + '</p>',
       '<form id="exerciseForm" data-topic="' + escape(topicId) + '">' + exerciseAnswerMarkup(question, state) + feedback +
         (!state.checked ? '<p class="study-form-message" aria-live="polite"></p><button class="primary-button exercise-submit" type="submit">Проверить</button>' : '<button class="primary-button exercise-submit" type="button" data-study-action="next-exercise" data-topic="' + escape(topicId) + '">' + (index + 1 === count ? 'Завершить набор' : 'Следующее задание') + ' <span>→</span></button>') +
-      '</form><div class="exercise-word-row">' + related + '</div></section><a class="text-button exercise-exit" href="#practice/' + escape(topicId) + '">Сохранить и выйти</a></main>',
-      '<aside class="exercise-help"><h2>Нужна подсказка?</h2>' + (rule ? renderRuleLink(question.rule_id, rule.title) : '') + '<a href="#topic/' + escape(topicId) + '">Теория: ' + escape(item.title) + '</a><p>Сначала ответь сам. После проверки можно открыть правило.</p></aside></div>'
+      '</form></section><a class="text-button exercise-exit" href="#practice/' + escape(topicId) + '">Сохранить и выйти</a></main></div>'
     ].join('');
   }
   function readExerciseAnswer(form, question, state) {
@@ -352,7 +388,7 @@
       '<a class="back-link" href="#practice/' + escape(topicId) + '"><span>←</span> К практике</a>',
       pageHeading(item ? item.level + ' / ' + item.title.toUpperCase() : 'ПРАКТИКА', 'Практика завершена', 'Можно повторить задания или перейти к тесту темы.'),
       '<section class="exercise-result-card"><span class="result-pill ' + (practicePassed ? 'is-green' : '') + '">' + (practicePassed ? 'Практика пройдена' : 'Набор завершён') + '</span><h2>' + (practicePassed ? 'Хорошая работа' : 'Ответы сохранены') + '</h2><div class="exercise-result-metrics"><article><span>Выполнено</span><strong>' + score.answered + ' / ' + (state.ids || []).length + '</strong></article><article><span>Верных ответов</span><strong>' + score.percent + '%</strong></article></div><p>' + (practicePassed ? 'Тест по теме теперь доступен.' : 'Для допуска к тесту нужно ответить хотя бы на 80% вопросов.') + '</p>',
-      practicePassed ? '<a class="primary-button" href="#topic-test/' + escape(topicId) + '">Перейти к тесту по теме</a>' : '<button class="primary-button" data-study-action="resume-exercise" data-topic="' + escape(topicId) + '">Продолжить упражнения</button>',
+      practicePassed ? '<a class="primary-button" href="#topic-test/' + escape(topicId) + '">Перейти к тесту по теме</a>' : '<button class="primary-button" data-study-action="resume-exercise" data-topic="' + escape(topicId) + '">Продолжить практику</button>',
       '<button class="secondary-button" data-study-action="restart-exercise" data-topic="' + escape(topicId) + '">Пройти набор ещё раз</button>',
       item && item.scenario_id ? '<a class="text-button" href="#chat/' + escape(item.scenario_id) + '">Открыть сценарий разговора →</a>' : '',
       test ? '<p class="study-best-score">Лучший результат теста темы: ' + test.bestScore + '%</p>' : '',
@@ -415,8 +451,8 @@
     const done = practiceDone(topicId);
     if (!done.done) return [
       '<a class="back-link" href="#practice/' + escape(topicId) + '"><span>←</span> К практике</a>',
-      pageHeading(item.level + ' / ' + item.title.toUpperCase(), 'Сначала — практика', 'Тест проверяет тему после упражнений или сценария.'),
-      '<section class="test-gate-card"><h2>Пройди один вид практики</h2><p>Заверши упражнения или разговор по теме. После этого откроются 10 вопросов без подсказок.</p><a class="primary-button" href="#practice/' + escape(topicId) + '">Выбрать практику</a></section>'
+      pageHeading(item.level + ' / ' + item.title.toUpperCase(), 'Сначала — практика', 'Тест проверяет тему после практики или сценария.'),
+      '<section class="test-gate-card"><h2>Пройди один вид практики</h2><p>Заверши практику или разговор по теме. После этого откроются 10 вопросов без подсказок.</p><a class="primary-button" href="#practice/' + escape(topicId) + '">Выбрать практику</a></section>'
     ].join('');
     let state = topicTestState(topicId);
     if (!state.ids || !state.ids.length) state = startTopicTest(topicId);
@@ -755,12 +791,18 @@
       renderFreeChatHistory(list),
     ].join('');
     const messages = session.messages || [];
+    const visibleAssistantText = messages.filter(function (message) { return message.role !== 'user'; }).map(function (message) { return message.text || ''; }).join(' ');
+    const availableWords = allVocabulary().filter(function (word) { return wordAppears(visibleAssistantText, word.word); });
     return [pageHeading('СВОБОДНЫЙ РАЗГОВОР', session.title, escape(session.level) + ' · ' + formatDate(session.createdAt)),
+      '<div class="free-chat-layout"><aside class="free-chat-aside"><article class="chat-context chat-vocab-context"><p class="context-label">СЛОВА ИЗ ДИАЛОГА</p><div class="target-vocabulary">' + (availableWords.map(function (word) {
+        const saved = dictionary().some(function (item) { return item.wordId === word.word_id; });
+        return '<button type="button" class="target-vocab-chip" data-study-action="save-chat-vocabulary-word" data-word-id="' + escape(word.word_id) + '" ' + (saved ? 'disabled' : '') + ' title="' + (saved ? 'Уже в словарике' : 'Добавить в словарик') + '">' + (saved ? '✓ ' : '+ ') + escape(word.word) + '</button>';
+      }).join('') || '<span class="chat-vocab-empty">Слова появятся по ходу диалога.</span>') + '</div><a href="#dictionary" class="text-button chat-dictionary-link">Открыть словарик <span>↗</span></a></article></aside>',
       '<section class="free-chat-panel"><div class="free-chat-messages" id="freeChatMessages">' + messages.map(function (message) {
-        return '<article class="free-chat-message ' + (message.role === 'user' ? 'is-user' : '') + '"><span>' + (message.role === 'user' ? 'Ты' : 'Собеседник') + '</span><p>' + escape(message.text) + '</p></article>';
+        return '<article class="free-chat-message ' + (message.role === 'user' ? 'is-user' : '') + '"><span>' + (message.role === 'user' ? 'Ты' : 'Собеседник') + '</span><p>' + (message.role === 'user' ? escape(message.text) : highlightFreeChatWords(message.text)) + '</p></article>';
       }).join('') + '</div>',
       session.finished ? '<div class="free-chat-finished"><strong>Разговор сохранён</strong><p>Можно начать новую тему или вернуться к истории свободных разговоров.</p><a class="primary-button" href="#free-chat">Новая тема</a><a class="secondary-button" href="#free-chat">К истории разговоров</a></div>' : '<form id="freeChatForm" data-chat-id="' + escape(session.id) + '"><label class="visually-hidden" for="freeChatMessage">Сообщение</label><textarea id="freeChatMessage" name="message" rows="3" maxlength="1000" required placeholder="Напиши ответ..."></textarea><div class="chat-composer-foot"><span id="freeChatCharacterCount">0 / 1000 символов</span><button class="primary-button" type="submit">Отправить <span>→</span></button></div></form><div class="free-chat-actions"><button type="button" class="secondary-button" data-study-action="finish-free-chat" data-chat-id="' + escape(session.id) + '">Завершить разговор</button><a class="text-button" href="#free-chat">История свободных разговоров →</a></div>',
-      '</section>'
+      '</section></div>'
     ].join('');
   }
   function createFreeChat(title) {
@@ -825,6 +867,17 @@
   }
   function handleSubmit(event) {
     const form = event.target;
+    if (form.id === 'profileNameForm') {
+      event.preventDefault();
+      const value = String(new FormData(form).get('displayName') || '').replace(/\s+/g, ' ').trim();
+      const message = form.querySelector('.profile-name-message');
+      if (!value) { if (message) message.textContent = 'Введи имя.'; return true; }
+      if (!app || !app.saveAccountName || !app.saveAccountName(value)) { if (message) message.textContent = 'Не удалось сохранить имя.'; return true; }
+      profileNameEditing = false;
+      if (app.renderApp) app.renderApp();
+      if (app.showToast) app.showToast('Имя сохранено.');
+      return true;
+    }
     if (form.id === 'exerciseForm') { event.preventDefault(); return handleExerciseSubmit(form); }
     if (form.id === 'topicTestForm') { event.preventDefault(); return handleTopicTestSubmit(form); }
     if (form.id === 'levelTestForm') { event.preventDefault(); return handleLevelTestSubmit(form); }
@@ -891,7 +944,17 @@
     if (!action) return false;
     const name = action.dataset.studyAction;
     const topicId = action.dataset.topic;
-    if (name === 'choose-practice') {
+    if (name === 'edit-profile-name') {
+      profileNameEditing = true;
+      if (app && app.renderApp) app.renderApp();
+      window.requestAnimationFrame(function () {
+        const input = document.querySelector('#profileDisplayName');
+        if (input) { input.focus(); input.select(); }
+      });
+    } else if (name === 'cancel-profile-name') {
+      profileNameEditing = false;
+      if (app && app.renderApp) app.renderApp();
+    } else if (name === 'choose-practice') {
       if (action.dataset.kind === 'chat') { const item = topic(topicId); if (item) window.location.hash = '#chat/' + encodeURIComponent(item.scenario_id); }
       else window.location.hash = '#exercise/' + encodeURIComponent(topicId);
     } else if (name === 'add-order-word' || name === 'remove-order-word') {
@@ -906,6 +969,7 @@
     } else if (name === 'resume-exercise') { window.location.hash = '#exercise/' + encodeURIComponent(topicId); }
     else if (name === 'restart-exercise') { startExercise(topicId, true); window.location.hash = '#exercise/' + encodeURIComponent(topicId); render(); }
     else if (name === 'save-exercise-word') { if (app && app.addVocabularyWord) app.addVocabularyWord(action.dataset.wordId, 'exercise'); }
+    else if (name === 'save-chat-vocabulary-word') { if (app && app.addVocabularyWord) app.addVocabularyWord(action.dataset.wordId, 'chat'); }
     else if (name === 'start-topic-test') { startTopicTest(topicId); render(); }
     else if (name === 'restart-topic-test') { startTopicTest(topicId); render(); }
     else if (name === 'start-level-test') { startLevelTest(currentLevel()); render(); }
