@@ -61,7 +61,7 @@ const levelDescriptions = {
   B2: 'Обсуждай сложные темы и выражай своё мнение.'
 };
 const topicIcons = ['✳', '⌂', '☕', '◷', '☼', '↗', '✈', '＋', '◇', '▣', '◎', '↗'];
-const sourceNames = { theory: 'Теория', chat: 'Чат', exercise: 'Практика' };
+const sourceNames = { theory: 'Теория', chat: 'Чат', exercise: 'Практика', custom: 'Моё слово' };
 
 function escapeHtml(value) {
   return String(value == null ? '' : value).replace(/[&<>"']/g, function (character) {
@@ -318,7 +318,7 @@ function optionsMarkup(item, index, topic, options) {
 
 function renderDictionary() {
   return [
-    '<section class="page-intro"><p class="page-kicker"><span class="kicker-mark">●</span> МОЯ ПРОГРАММА</p><h1 class="page-title">Мой словарик</h1><p class="page-subtitle">', dictionary.length, ' ', pluralWord(dictionary.length, ['слово', 'слова', 'слов']), ' сохранено · слова из теории, практики и разговоров собраны в одном месте</p></section>',
+    '<section class="page-intro"><p class="page-kicker"><span class="kicker-mark">●</span> МОЯ ПРОГРАММА</p><h1 class="page-title">Мой словарик</h1><p class="page-subtitle">', dictionary.length, ' ', pluralWord(dictionary.length, ['слово', 'слова', 'слов']), ' сохранено · слова из курса и твои собственные слова собраны в одном месте</p></section>',
     '<div class="dictionary-layout"><main class="dictionary-primary">',
       '<div class="dictionary-toolbar"><label class="dictionary-search"><span class="dictionary-search-icon">⌕</span><input id="dictionarySearch" type="search" value="', escapeHtml(dictionaryQuery), '" placeholder="Слово или перевод..." aria-label="Поиск по словарику"></label>',
         '<div class="dictionary-filters" aria-label="Источник слов">',
@@ -326,12 +326,13 @@ function renderDictionary() {
           '<button type="button" class="filter-chip ', dictionaryFilter === 'theory' ? 'is-active' : '', '" data-action="source-filter" data-filter="theory">Теория · ', dictionary.filter(function (item) { return item.source === 'theory'; }).length, '</button>',
           '<button type="button" class="filter-chip ', dictionaryFilter === 'exercise' ? 'is-active' : '', '" data-action="source-filter" data-filter="exercise">Практика · ', dictionary.filter(function (item) { return item.source === 'exercise'; }).length, '</button>',
           '<button type="button" class="filter-chip ', dictionaryFilter === 'chat' ? 'is-active' : '', '" data-action="source-filter" data-filter="chat">Чат · ', dictionary.filter(function (item) { return item.source === 'chat'; }).length, '</button>',
+          '<button type="button" class="filter-chip ', dictionaryFilter === 'custom' ? 'is-active' : '', '" data-action="source-filter" data-filter="custom">Мои слова · ', dictionary.filter(function (item) { return item.source === 'custom'; }).length, '</button>',
         '</div></div>',
       '<div class="dictionary-summary"><span>Показано <strong id="dictionaryResultCount">', dictionary.length, '</strong> из ', dictionary.length, '</span><span>Сначала новые слова ↓</span></div>',
       '<div class="dictionary-list" id="dictionaryList"></div>',
     '</main><aside class="dictionary-sidebar">',
-      '<article class="dictionary-side-card"><p class="context-label">О СЛОВАРИКЕ</p><h2>Слова из обучения</h2><p>Сохраняй слова в теории и практике или нажимай на выделенное слово в разговоре.</p><div class="dictionary-source-lines"><span><i class="source-dot theory-dot"></i>Теория</span><span><i class="source-dot chat-dot"></i>Разговор</span><span><i class="source-dot theory-dot"></i>Практика</span></div></article>',
-      '<article class="dictionary-side-card dictionary-tip-card"><span class="dictionary-tip-icon">✳</span><h2>Ищи по слову или переводу</h2><p>Результаты обновляются прямо во время ввода. Удалить слово можно кнопкой × в его карточке.</p><a href="#topics" class="text-button">Открыть темы <span>→</span></a></article>',
+      '<article class="dictionary-side-card"><p class="context-label">О СЛОВАРИКЕ</p><h2>Слова и переводы</h2><p>Сохраняй слова из курса или добавляй собственные пары перевода.</p><div class="dictionary-source-lines"><span><i class="source-dot theory-dot"></i>Теория</span><span><i class="source-dot chat-dot"></i>Разговор</span><span><i class="source-dot theory-dot"></i>Практика</span><span><i class="source-dot custom-dot"></i>Мои слова</span></div></article>',
+      '<article class="dictionary-side-card dictionary-tip-card dictionary-custom-card"><h2>Добавить своё слово</h2><p>Запиши английское слово и его перевод, чтобы сохранить их в словарике.</p><form id="customWordForm" class="dictionary-custom-form"><label for="customWordEnglish">Английское слово<input id="customWordEnglish" name="word" type="text" maxlength="80" autocomplete="off" required placeholder="Например, journey"></label><label for="customWordTranslation">Перевод<input id="customWordTranslation" name="translation" type="text" maxlength="120" autocomplete="off" required placeholder="Например, путешествие"></label><button type="submit" class="primary-button">Добавить в словарик <span>→</span></button></form></article>',
     '</aside></div>'
   ].join('');
 }
@@ -393,7 +394,7 @@ function renderDictionaryList() {
   const filtered = getFilteredDictionary();
   count.textContent = String(filtered.length);
   if (!filtered.length) {
-    const suggestions = findCourseWordSuggestions(dictionaryQuery);
+    const suggestions = dictionaryFilter === 'all' ? findCourseWordSuggestions(dictionaryQuery) : [];
     if (suggestions.length) {
       list.innerHTML = '<div class="dictionary-empty"><strong>Эти слова есть в курсе</strong><p>Добавь нужное в личный словарик.</p></div>' + suggestions.map(function (entry) {
         const word = entry.word;
@@ -406,7 +407,7 @@ function renderDictionaryList() {
     return;
   }
   list.innerHTML = filtered.map(function (item) {
-    return '<article class="dictionary-row"><div class="dictionary-row-head">' + renderDictionaryWord(item.word, item.translation, item.ipa) + renderDictionaryDeleteControl(item) + '</div><p class="dictionary-example">' + escapeHtml(item.exampleEn || item.exampleRu || '') + '</p><div class="dictionary-row-foot"><span class="dictionary-origin">' + escapeHtml(sourceNames[item.source] || 'Теория') + '</span><span>' + escapeHtml(formatDate(item.addedAt)) + '</span></div>' + renderDictionaryDeleteConfirmation(item) + '</article>';
+    return '<article class="dictionary-row"><div class="dictionary-row-head">' + renderDictionaryWord(item.word, item.translation, item.ipa) + renderDictionaryDeleteControl(item) + '</div>' + (item.exampleEn || item.exampleRu ? '<p class="dictionary-example">' + escapeHtml(item.exampleEn || item.exampleRu) + '</p>' : '') + '<div class="dictionary-row-foot"><span class="dictionary-origin">' + escapeHtml(sourceNames[item.source] || 'Теория') + '</span><span>' + escapeHtml(formatDate(item.addedAt)) + '</span></div>' + renderDictionaryDeleteConfirmation(item) + '</article>';
   }).join('');
 }
 
@@ -707,6 +708,40 @@ document.addEventListener('click', function (event) {
 document.addEventListener('submit', function (event) {
   if (window.LinguaFlows && window.LinguaFlows.handleSubmit(event)) return;
   if (window.LinguaStudy && window.LinguaStudy.handleSubmit(event)) return;
+  if (event.target.id === 'customWordForm') {
+    event.preventDefault();
+    const formData = new FormData(event.target);
+    const word = String(formData.get('word') || '').replace(/\s+/g, ' ').trim();
+    const translation = String(formData.get('translation') || '').replace(/\s+/g, ' ').trim();
+    if (!word || !translation) return;
+    const normalizedWord = normalizeAnswer(word);
+    if (dictionary.some(function (item) { return normalizeAnswer(item.word) === normalizedWord; })) {
+      showToast('Это слово уже есть в словарике.');
+      return;
+    }
+    dictionary.push({
+      wordId: 'custom-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 8),
+      word: word,
+      ipa: '',
+      translation: translation,
+      exampleEn: '',
+      exampleRu: '',
+      source: 'custom',
+      addedAt: new Date().toISOString(),
+      box: 1,
+      nextReviewAt: new Date(Date.now() + 86400000).toISOString(),
+      correctCount: 0,
+      wrongCount: 0,
+      learned: false
+    });
+    writeProfileStorage('dictionary', dictionary);
+    dictionaryQuery = '';
+    dictionaryFilter = 'all';
+    dictionaryDeletePendingWordId = '';
+    render();
+    showToast('«' + word + '» добавлено в словарик.');
+    return;
+  }
   if (event.target.id === 'chatForm') {
     event.preventDefault();
     sendChatMessage();

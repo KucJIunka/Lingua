@@ -711,9 +711,15 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .dictionary-source-lines span { display: flex; align-items: center; gap: 8px; }
 .source-dot { width: 7px; height: 7px; border-radius: 50%; background: #3567f5; }
 .chat-dot { background: #e6a372; }
+.custom-dot { background: #8a83d8; }
 .dictionary-tip-card { background: #f2f5ff; }
 .dictionary-tip-icon { display: block; margin-bottom: 10px; color: #3567f5; font-size: 17px; }
 .dictionary-side-card .text-button { margin-top: 10px; font-size: 10px; }
+.dictionary-custom-form { display: grid; gap: 10px; margin-top: 14px; }
+.dictionary-custom-form label { display: grid; gap: 5px; color: #536078; font-size: 9px; font-weight: 700; }
+.dictionary-custom-form input { width: 100%; min-width: 0; height: 37px; padding: 0 10px; border: 1px solid #dfe5f6; border-radius: 9px; background: #fff; color: var(--ink); font-size: 11px; }
+.dictionary-custom-form input::placeholder { color: #a0a9ba; }
+.dictionary-custom-form .primary-button { width: 100%; min-height: 38px; margin-top: 2px; padding: 0 10px; font-size: 10px; }
 
 .chat-page-heading { margin-bottom: 18px; }
 .chat-page-heading .page-title { font-size: clamp(28px,3vw,36px); }
